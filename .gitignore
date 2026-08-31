@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration (contains API keys) - copy vista.config.example.json instead
+vista.config.json
+DiagramAI_Evaluation/quality_review.config.json
+
+# Run outputs
+artifacts/
+test/
+test_out/
+*.log
+
+# Local experiment data and paper notes
+newtest/
+prompt_total/
+paper_assets/
+e2e_out/

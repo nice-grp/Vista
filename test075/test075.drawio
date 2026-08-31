@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" modified="2026-03-14T16:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="物流配送流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="30.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Transportation Hub" style="rounded=1;fontSize=20;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="110.0" width="240.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Sort Packages" style="rounded=1;fontSize=20;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="240.0" width="240.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Check Destination" style="rounded=0;fontSize=20;shape=rhombus;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="370.0" y="370.0" width="260.0" height="120.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Deliver to Residence" style="rounded=1;fontSize=20;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="130.0" y="560.0" width="240.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Deliver to Business" style="rounded=1;fontSize=20;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="630.0" y="560.0" width="240.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Handover to Customer" style="rounded=1;fontSize=20;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="720.0" width="240.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="End" style="rounded=0;fontSize=20;shape=ellipse;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;aspect=fixed" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="850.0" width="80.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000;labelBackgroundColor=#F3F4F6" value="Dispatch goods">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_2" edge="1" parent="1" source="n_3" target="n_4" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000;labelBackgroundColor=#F3F4F6" value="Residential">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_3_5_3" edge="1" parent="1" source="n_3" target="n_5" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000;labelBackgroundColor=#F3F4F6" value="Commercial">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4_6_4" edge="1" parent="1" source="n_4" target="n_6" style="html=1;edgeStyle=curved=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_5" edge="1" parent="1" source="n_5" target="n_6" style="html=1;edgeStyle=curved=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7_6" edge="1" parent="1" source="n_6" target="n_7" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

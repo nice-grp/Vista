@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T00:00:00" agent="DrawioFixer" version="21.0.0">
+  <diagram name="饮食记录添加流程图" id="diet-flow-01">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 节点定义 -->
+        <!-- 起始：胶囊形 -->
+        <mxCell id="n_1" value="开始" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="40" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 处理：斜角矩形 -->
+        <mxCell id="n_2" value="将服务器中食物信息列表显示出来" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="130" width="280" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- 操作：直角矩形 -->
+        <mxCell id="n_3" value="选择食物" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="230" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 操作：直角矩形 -->
+        <mxCell id="n_4" value="跳转进入食物详情页面" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="290" y="320" width="200" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 处理：斜角矩形 -->
+        <mxCell id="n_5" value="输入食用分量、选择餐别" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="260" y="410" width="260" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- 判断：菱形 -->
+        <mxCell id="n_6" value="餐别、分量不为空" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="510" width="180" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- 操作：直角矩形 (添加成功) -->
+        <mxCell id="n_7" value="添加成功" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="650" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 操作：直角矩形 (添加失败) -->
+        <mxCell id="n_11" value="添加失败" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="550" y="650" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 操作：直角矩形 -->
+        <mxCell id="n_8" value="跳转到饮食管理主界面" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="290" y="740" width="200" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 处理：斜角矩形 -->
+        <mxCell id="n_9" value="显示已添加的记录" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="270" y="830" width="240" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- 结束：胶囊形 -->
+        <mxCell id="n_10" value="结束" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="930" width="160" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 连线定义 -->
+        <mxCell id="e1" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_1" target="n_2" />
+        <mxCell id="e2" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_2" target="n_3" />
+        <mxCell id="e3" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_3" target="n_4" />
+        <mxCell id="e4" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_4" target="n_5" />
+        <mxCell id="e5" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_5" target="n_6" />
+        
+        <!-- Y 分支 -->
+        <mxCell id="e6" value="Y" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n_6" target="n_7">
+          <mxGeometry x="-0.3333" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- N 分支与添加失败逻辑 -->
+        <mxCell id="e7" value="N" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n_6" target="n_11">
+          <mxGeometry x="-0.65" y="-15" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="550" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 添加失败回环至输入步骤 -->
+        <mxCell id="e11" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n_11" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e8" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_7" target="n_8" />
+        <mxCell id="e9" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_8" target="n_9" />
+        <mxCell id="e10" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="n_9" target="n_10" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

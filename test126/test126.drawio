@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net" modified="2026-03-18T14:03:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="预授权押金处理流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="400" height="40" as="geometry" />
+        </mxCell>
+        <!-- 起始节点 -->
+        <mxCell id="n_1" value="预授权&#10;押金列表" style="rounded=1;arcSize=50;fontSize=22;fillColor=#E5E7EB;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="200" height="80" as="geometry" />
+        </mxCell>
+        <!-- 左分支 -->
+        <mxCell id="n_2" value="未完成" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="260" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="押金处理" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="420" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="押金详情信息" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="580" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="创建转支付订单" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="780" width="200" height="80" as="geometry" />
+        </mxCell>
+        <!-- 右分支 -->
+        <mxCell id="n_7" value="已完成" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="500" y="260" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="查看" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="500" y="420" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="解冻预授权押金" style="rounded=0;fontSize=22;fillColor=#FFF2E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="500" y="780" width="200" height="80" as="geometry" />
+        </mxCell>
+        <!-- 连接线逻辑 -->
+        <mxCell id="e1" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=classic;strokeColor=#000000;exitX=0.25;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_1" target="n_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=classic;strokeColor=#000000;exitX=0.75;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_7" target="n_8" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 查看 -> 押金详情信息 (L型接入侧面) -->
+        <mxCell id="e6" edge="1" parent="1" source="n_8" target="n_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=classic;strokeColor=#000000;exitX=0.5;exitY=1;entryX=1;entryY=0.5;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 底部 T 型分支 -->
+        <mxCell id="e7" edge="1" parent="1" source="n_4" target="n_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=classic;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="720" />
+              <mxPoint x="200" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_4" target="n_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=classic;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="720" />
+              <mxPoint x="600" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

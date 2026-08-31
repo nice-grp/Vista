@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="Mozilla/5.0" version="21.0.0">
+  <diagram name="AlarmClockFlow">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 最外层浅棕色边框 -->
+        <mxCell id="border" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#D2B48C;strokeWidth=2;sketch=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="20" width="850" height="950" as="geometry" />
+        </mxCell>
+        <!-- Start 节点 -->
+        <mxCell id="n_1" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="50" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- Alarm Rings 节点 -->
+        <mxCell id="n_2" value="Alarm Rings" style="whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="160" y="210" width="180" height="70" as="geometry" />
+        </mxCell>
+        <!-- Ready to Get Up? 决策节点 -->
+        <mxCell id="n_3" value="Ready to&lt;br&gt;Get Up?" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="150" y="360" width="200" height="120" as="geometry" />
+        </mxCell>
+        <!-- NO! 分支标签 -->
+        <mxCell id="n_4" value="NO!" style="whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1;fontSize=16;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="405" width="60" height="30" as="geometry" />
+        </mxCell>
+        <!-- Yes 分支标签 -->
+        <mxCell id="n_5" value="Yes" style="whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1;fontSize=16;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="220" y="520" width="60" height="30" as="geometry" />
+        </mxCell>
+        <!-- Hit Snooze Button 节点 -->
+        <mxCell id="n_6" value="Hit Snooze&lt;br&gt;Button" style="whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="520" y="380" width="180" height="80" as="geometry" />
+        </mxCell>
+        <!-- Climb Out of Bed 节点 -->
+        <mxCell id="n_7" value="Climb Out&lt;br&gt;of Bed" style="whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="160" y="600" width="180" height="80" as="geometry" />
+        </mxCell>
+        <!-- End 节点 -->
+        <mxCell id="n_8" value="End" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="210" y="760" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- Delay 节点 (修正为左矩形右半圆形状) -->
+        <mxCell id="n_9" value="Delay" style="shape=delay;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=2;fontSize=20;sketch=1;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="520" y="210" width="180" height="70" as="geometry" />
+        </mxCell>
+        <!-- 注释文字 1 -->
+        <mxCell id="n_10" value="Average 3 Times" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#000000;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="400" width="140" height="40" as="geometry" />
+        </mxCell>
+        <!-- 注释文字 2 -->
+        <mxCell id="n_11" value="Set for 5 Min." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#000000;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="225" width="140" height="40" as="geometry" />
+        </mxCell>
+        <!-- 连线：Start -> Alarm Rings -->
+        <mxCell id="e_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：Alarm Rings -> Ready -->
+        <mxCell id="e_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：Ready -> NO! -> Hit Snooze -->
+        <mxCell id="e_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=2;endArrow=none;endFill=0;sketch=1;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_4" target="n_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：Ready -> Yes -> Climb Out -->
+        <mxCell id="e_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=2;endArrow=none;endFill=0;sketch=1;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_5" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：Climb Out -> End -->
+        <mxCell id="e_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_7" target="n_8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：Hit Snooze -> Delay -->
+        <mxCell id="e_8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_6" target="n_9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 修正后的循环线：Delay -> Line above Alarm Rings -->
+        <mxCell id="e_9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;sketch=1;" edge="1" parent="1" source="n_9" target="n_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="170" />
+              <mxPoint x="250" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

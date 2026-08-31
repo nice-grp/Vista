@@ -1,0 +1,134 @@
+<mxfile host="app.diagrams.net" modified="2026-03-14T15:40:50" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1040" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="危机管理流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#4B0082" vertex="1" parent="1">
+          <mxGeometry x="120.0" y="20.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Start Crisis Management" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="80.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Is it a Supply Chain Disruption?" style="rounded=1;fontSize=14;shape=rhombus;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="180.0" width="220.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Is it a Product Recall?" style="rounded=1;fontSize=14;shape=rhombus;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="670.0" y="320.0" width="220.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Assess the Extent of Disruption" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150.0" y="450.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Communicate with Suppliers" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150.0" y="540.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Develop Contingency Plans" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150.0" y="630.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Implement Contingency Plans" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150.0" y="720.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Identify Cause of Recall" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="450.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Communicate with Customers and Stakeholders" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="540.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Execute Recall Plan" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="630.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Address the Root Cause" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="720.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Review and Update Policies" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="810.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="Handle Other Crisis" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="670.0" y="450.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_14" value="Assess and Respond Accordingly" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="670.0" y="540.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_15" value="Monitor and Adjust as Necessary" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="960.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_16" value="End Crisis Management" style="rounded=1;fontSize=14;shape=rectangle;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="1060.0" width="220.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_4_1" edge="1" parent="1" source="n_2" target="n_4" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=12;fontColor=#000000;labelBackgroundColor=#F5F5F5" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4_5_2" edge="1" parent="1" source="n_4" target="n_5" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_3" edge="1" parent="1" source="n_5" target="n_6" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7_4" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_15_5" edge="1" parent="1" source="n_7" target="n_15" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="900" />
+              <mxPoint x="520" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_3_6" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=12;fontColor=#000000;labelBackgroundColor=#F5F5F5" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_3_8_7" edge="1" parent="1" source="n_3" target="n_8" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=12;fontColor=#000000;labelBackgroundColor=#F5F5F5" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_8_9_8" edge="1" parent="1" source="n_8" target="n_9" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_9" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_11_10" edge="1" parent="1" source="n_10" target="n_11" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_11_12_11" edge="1" parent="1" source="n_11" target="n_12" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12_15_12" edge="1" parent="1" source="n_12" target="n_15" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_13_13" edge="1" parent="1" source="n_3" target="n_13" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=12;fontColor=#000000;labelBackgroundColor=#F5F5F5" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_13_14_14" edge="1" parent="1" source="n_13" target="n_14" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_14_15_15" edge="1" parent="1" source="n_14" target="n_15" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="900" />
+              <mxPoint x="520" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_15_16_16" edge="1" parent="1" source="n_15" target="n_16" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="QualityAssistant" version="20.1.0">
+  <diagram name="Page-1" id="website_structure">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="网站功能架构流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="800" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- 第一层 -->
+        <mxCell id="n_1" value="网站" style="rounded=0;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="540" y="80" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 第二层 -->
+        <mxCell id="n_2" value="会员" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="340" y="180" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="游客" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="940" y="180" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 第三层 -->
+        <mxCell id="n_4" value="登录" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="浏览信息" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="210" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="社区" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="旅行活动" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="690" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="注册" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="940" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 第四层 -->
+        <mxCell id="n_9" value="景点信息" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="140" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="酒店信息" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="280" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="发帖回帖" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="380" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="浏览帖子" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="520" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="发起活动" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="620" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_14" value="参与活动" style="rounded=0;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="760" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e1" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_1" target="n_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_2" target="n_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_2" target="n_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_2" target="n_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_2" target="n_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n_3" target="n_8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_5" target="n_9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_5" target="n_10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n_6" target="n_11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_6" target="n_12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n_7" target="n_13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="n_7" target="n_14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

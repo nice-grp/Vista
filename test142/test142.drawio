@@ -1,0 +1,95 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="5.0" version="21.0.0">
+  <diagram name="数据中心资源调度系统">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 最外层大框 -->
+        <mxCell id="outer_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="40" width="700" height="780" as="geometry" />
+        </mxCell>
+        
+        <!-- 标题 -->
+        <mxCell id="title" value="数据中心资源调度系统" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#000000;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="700" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- 第一层：虚拟机管理模块 -->
+        <mxCell id="vm_mgmt" value="虚拟机管理模块" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 第二层：虚拟机队列 & 宿主机队列 -->
+        <mxCell id="vm_queue" value="虚拟机队列" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="110" y="300" width="200" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="host_queue" value="宿主机队列" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="510" y="300" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 第三层：虚拟机调度模块 -->
+        <mxCell id="vm_sched" value="虚拟机调度模块" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="310" y="480" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 第四层：宿主机管理模块 -->
+        <mxCell id="host_mgmt" value="宿主机管理模块" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="510" y="680" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 连线 1: 虚拟机管理 -> 虚拟机队列 -->
+        <mxCell id="edge1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="vm_mgmt" target="vm_queue">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label1" value="添加/删除" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;labelBackgroundColor=none;" vertex="1" connectable="0" parent="edge1">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="-45" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 连线 2: 虚拟机管理 -> 宿主机队列 -->
+        <mxCell id="edge2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="vm_mgmt" target="host_queue">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label2" value="更新" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;labelBackgroundColor=none;" vertex="1" connectable="0" parent="edge2">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="35" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 连线 3: 虚拟机调度 -> 虚拟机队列 (向上斜线) -->
+        <mxCell id="edge3" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="vm_sched" target="vm_queue">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label3" value="更新" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;labelBackgroundColor=none;" vertex="1" connectable="0" parent="edge3">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="-30" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 连线 4: 虚拟机调度 -> 宿主机队列 (向上斜线) -->
+        <mxCell id="edge4" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="vm_sched" target="host_queue">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label4" value="更新" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;labelBackgroundColor=none;" vertex="1" connectable="0" parent="edge4">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="-30" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 连线 5: 宿主机管理 -> 宿主机队列 (垂直向上) -->
+        <mxCell id="edge5" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="host_mgmt" target="host_queue">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label5" value="电源管理" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;labelBackgroundColor=none;" vertex="1" connectable="0" parent="edge5">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="45" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

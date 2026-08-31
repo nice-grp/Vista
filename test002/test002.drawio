@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" modified="2026-03-02T17:30:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 背景区域: Hash Map -->
+        <mxCell id="bg_hash_map" value="hash map" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;verticalAlign=top;align=center;fontStyle=1;fontSize=24;fontColor=#000000;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="220" height="520" as="geometry" />
+        </mxCell>
+        
+        <!-- 背景区域: Doubly Linked List -->
+        <mxCell id="bg_dll" value="doubly linked list" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;verticalAlign=top;align=center;fontStyle=1;fontSize=24;fontColor=#000000;strokeWidth=2;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="420" y="120" width="220" height="520" as="geometry" />
+        </mxCell>
+
+        <!-- Left: Hash Map Keys (White Ellipses) -->
+        <mxCell id="n_1" value="key1" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="82.5" y="210" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="key2" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="82.5" y="290" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="key3" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="82.5" y="370" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="key4" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="82.5" y="450" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="key5" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="82.5" y="530" width="135.0" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Special Node: Newest (Hexagon Above) -->
+        <mxCell id="n_6" value="newest" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="30" width="135.0" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Right: DLL Tuples (Gray Ellipses) -->
+        <mxCell id="n_7" value="tuple1" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="210" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="tuple2" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="290" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="tuple3" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="370" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="tuple4" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="450" width="135.0" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="tuple5" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#C8C8C8;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="530" width="135.0" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Special Node: Oldest (Hexagon Below) -->
+        <mxCell id="n_12" value="oldest" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=20;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="670" width="135.0" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: Key to Tuple (Horizontal) -->
+        <mxCell id="e_1_7_0" edge="1" parent="1" source="n_1" target="n_7" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_8_1" edge="1" parent="1" source="n_2" target="n_8" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_9_2" edge="1" parent="1" source="n_3" target="n_9" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_10_3" edge="1" parent="1" source="n_4" target="n_10" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_11_4" edge="1" parent="1" source="n_5" target="n_11" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: Newest (Down) and Oldest (Up) -->
+        <mxCell id="e_6_7_5" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12_11_6" edge="1" parent="1" source="n_12" target="n_11" style="html=1;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: DLL Double Arrows (Vertical between tuples) -->
+        <mxCell id="e_7_8_7" edge="1" parent="1" source="n_7" target="n_8" style="html=1;rounded=0;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_9_8" edge="1" parent="1" source="n_8" target="n_9" style="html=1;rounded=0;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_9" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_11_10" edge="1" parent="1" source="n_10" target="n_11" style="html=1;rounded=0;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

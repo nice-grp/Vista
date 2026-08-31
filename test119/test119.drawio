@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00.000Z" agent="ManualFix" version="21.0.0" type="device">
+  <diagram id="AppKitConfigFlow" name="AppKit配置流程">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 起始节点: appkit (居中放置在上下分支之间) -->
+        <mxCell id="node_appkit" value="appkit" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#000000;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="265" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ========================== 上分支: 场景流 ========================== -->
+        <mxCell id="node_scene" value="场景" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="140" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 上分支 路径 1 (上方) -->
+        <mxCell id="node_config1" value="config" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="360" y="80" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_limit1" value="limit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="520" y="80" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_content1" value="content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="680" y="80" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 上分支 路径 2 (下方) -->
+        <mxCell id="node_config2" value="config" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="360" y="200" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_limit2" value="limit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="520" y="200" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_content2" value="content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="680" y="200" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ========================== 下分支: 首页流 ========================== -->
+        <mxCell id="node_home_icon" value="首页icon配置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="390" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 美食路径 -->
+        <mxCell id="node_food" value="美食" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="380" y="390" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_v796" value="{version:7.9.6 city:上海}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="540" y="390" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_content3" value="content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="780" y="390" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 电影路径 -->
+        <mxCell id="node_movie" value="电影" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="380" y="500" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_v806" value="{version:8.0.6 city:北京|上海}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="540" y="500" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="node_content4" value="content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1F2D3;strokeColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="800" y="500" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ========================== 连接线 ========================== -->
+        <!-- AppKit 分路 -->
+        <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="node_appkit" target="node_scene">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="node_appkit" target="node_home_icon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 上分支连接 -->
+        <mxCell id="edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="node_scene" target="node_config1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_config1" target="node_limit1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_limit1" target="node_content1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="node_scene" target="node_config2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_config2" target="node_limit2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_limit2" target="node_content2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 下分支连接 -->
+        <mxCell id="edge9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_home_icon" target="node_food">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_food" target="node_v796">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_v796" target="node_content3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 美食到电影关联 -->
+        <mxCell id="edge12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;" edge="1" parent="1" source="node_food" target="node_movie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="edge13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_movie" target="node_v806">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;" edge="1" parent="1" source="node_v806" target="node_content4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

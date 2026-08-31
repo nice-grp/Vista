@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" modified="2026-03-12T20:44:47" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="1300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="工资流程流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="30.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Start Payroll Process" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="100.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Collect Time Sheets" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="200.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Update Employee Hours" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="300.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Calculate Gross Pay" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="400.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Apply Deductions" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="500.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Calculate Net Pay" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="600.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Process Taxes" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="700.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Finalize Payroll" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="800.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Disburse Payments" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="900.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Generate Payroll Reports" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="1000.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="End Payroll Process" style="rounded=1;fontSize=24;fillColor=#e6e6ff;strokeColor=#663399;fontColor=#663399;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Georgia;" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="1100.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_2" edge="1" parent="1" source="n_3" target="n_4" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5_3" edge="1" parent="1" source="n_4" target="n_5" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_4" edge="1" parent="1" source="n_5" target="n_6" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7_5" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_8_6" edge="1" parent="1" source="n_7" target="n_8" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_9_7" edge="1" parent="1" source="n_8" target="n_9" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_8" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_11_9" edge="1" parent="1" source="n_10" target="n_11" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

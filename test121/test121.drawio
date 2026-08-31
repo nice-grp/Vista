@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" modified="2026-03-17T11:05:19" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n_1" value="研究背景" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="550.0" y="40.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="国内外研究" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="550.0" y="160.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="节水型公园绿地建设内涵" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="280.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="节水型公园绿地建设的目标" style="rounded=0;fontSize=18;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="20.0" y="400.0" width="200.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="节水型公园绿地建设的原则" style="rounded=0;fontSize=18;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="400.0" width="200.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="节水型公园绿地建设的措施" style="rounded=0;fontSize=18;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="480.0" y="400.0" width="200.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="石河子市公园绿地节水分析及存在的问题" style="rounded=0;fontSize=18;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="900.0" y="280.0" width="320.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="新疆石河子市节水型公园绿地建设措施" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="550.0" y="550.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="以世纪公园为例的公园绿地节水改造" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="550.0" y="670.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="结论与展望" style="rounded=0;fontSize=20;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="550.0" y="790.0" width="300.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_7_2" edge="1" parent="1" source="n_2" target="n_7" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_3" edge="1" parent="1" source="n_3" target="n_4" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_5_4" edge="1" parent="1" source="n_3" target="n_5" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_6_5" edge="1" parent="1" source="n_3" target="n_6" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_8_6" edge="1" parent="1" source="n_3" target="n_8" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_8_7" edge="1" parent="1" source="n_4" target="n_8" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_8_8" edge="1" parent="1" source="n_5" target="n_8" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_8_9" edge="1" parent="1" source="n_6" target="n_8" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_8_10" edge="1" parent="1" source="n_7" target="n_8" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_9_11" edge="1" parent="1" source="n_8" target="n_9" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_12" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;endArrow=none;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

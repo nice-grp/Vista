@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T15:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Main vertical flow -->
+        <mxCell id="n_1" value="Workplace Injury/accident" style="rounded=1;fontSize=18;fillColor=#4a7abc;strokeColor=#4a7abc;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="400" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Apply first-aid" style="rounded=1;fontSize=18;fillColor=#4a7abc;strokeColor=#4a7abc;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="300" y="160" width="400" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Know immune status and history" style="rounded=1;fontSize=18;fillColor=#4a7abc;strokeColor=#4a7abc;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="300" y="280" width="400" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Left branch (Cyan) - Center x=260 -->
+        <mxCell id="n_4" value="Daytime hours at Affiliated Hospital" style="rounded=1;fontSize=16;fillColor=#56b4c9;strokeColor=#56b4c9;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Trainee informs immediate supervisor and reports to Occupational/Employee Health Office." style="rounded=1;fontSize=15;fillColor=#ffffff;strokeColor=#56b4c9;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;html=1;whiteSpace=wrap;spacing=5" vertex="1" parent="1">
+          <mxGeometry x="60" y="560" width="400" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Occupational Health protocol followed, incident report completed, copy to Program and PGME Office." style="rounded=1;fontSize=15;fillColor=#ffffff;strokeColor=#56b4c9;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;html=1;whiteSpace=wrap;spacing=5" vertex="1" parent="1">
+          <mxGeometry x="60" y="730" width="400" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Right branch (Green) - Center x=740 -->
+        <mxCell id="n_7" value="Training site outside GTA, no Employee Health Office or evening or weekend hours" style="rounded=1;fontSize=16;fillColor=#88b04b;strokeColor=#88b04b;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="540" y="420" width="400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="GO TO NEAREST EMERGENCY ROOM&#10;Identify self as PG trainee and ask for immediate assistance." style="rounded=1;fontSize=15;fillColor=#ffffff;strokeColor=#88b04b;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;html=1;whiteSpace=wrap;spacing=5" vertex="1" parent="1">
+          <mxGeometry x="540" y="560" width="400" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Complete incident report form as per institution protocol; send copy to Program Office and PGME." style="rounded=1;fontSize=15;fillColor=#ffffff;strokeColor=#88b04b;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;html=1;whiteSpace=wrap;spacing=5" vertex="1" parent="1">
+          <mxGeometry x="540" y="730" width="400" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e_1" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Symmetrical T-Split from n_3 -->
+        <mxCell id="e_3" edge="1" parent="1" source="n_3" target="n_4" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="380" />
+              <mxPoint x="260" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4" edge="1" parent="1" source="n_3" target="n_7" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="380" />
+              <mxPoint x="740" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Vertical branch arrows -->
+        <mxCell id="e_5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7" edge="1" parent="1" source="n_7" target="n_8" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8" edge="1" parent="1" source="n_8" target="n_9" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

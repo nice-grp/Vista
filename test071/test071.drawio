@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" modified="2026-03-14T16:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="员工发展计划流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="20.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Start" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="425.0" y="90.0" width="150.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Assess Employee Needs" style="rounded=0;fontSize=16;shape=rhombus;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="360.0" y="190.0" width="280.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Design Program" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="330.0" width="200.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Implement Program" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="450.0" width="200.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Monitor and Evaluate" style="rounded=0;fontSize=16;shape=rhombus;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="360.0" y="570.0" width="280.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Adjust and Continue" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="710.0" width="200.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="End" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="425.0" y="830.0" width="150.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_2" edge="1" parent="1" source="n_3" target="n_4" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5_3" edge="1" parent="1" source="n_4" target="n_5" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_4" edge="1" parent="1" source="n_5" target="n_6" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;fontSize=14;fontColor=#000000;labelBackgroundColor=#F3F4F6;" value="Success">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_7_5" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_2_6" edge="1" parent="1" source="n_5" target="n_2" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=2.0;strokeColor=#000000;fontSize=14;fontColor=#000000;exitX=1;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#F3F4F6;" value="Needs Improvement">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="620" />
+              <mxPoint x="780" y="240" />
+            </Array>
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net" modified="2026-03-11T13:03:40" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Nodes -->
+        <mxCell id="n_1" value="x ~ P₀" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="150" y="150" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="y ~ Pₜ" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="440" y="150" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="z ~ P₁" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="730" y="150" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="uₓ ~ Q" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="150" y="450" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="u ~ Q" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="440" y="450" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="u_z ~ Q" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="730" y="450" width="120" height="120" as="geometry" />
+        </mxCell>
+        <!-- Edges: Blue Horizontal -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#0000FF;strokeWidth=1.5;endFill=1;startFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#0000FF;strokeWidth=1.5;endFill=1;startFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <!-- Edge: Blue Arc -->
+        <mxCell id="e_1_3" edge="1" parent="1" source="n_1" target="n_3" style="curved=1;endArrow=classic;html=1;strokeColor=#0000FF;strokeWidth=1.5;endFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="50" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_pi3" value="\(\pi_3(x,y,z)\)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#0000FF;fontSize=16;fontFamily=Times New Roman;" vertex="1" connectable="0" parent="e_1_3">
+          <mxGeometry x="0.05" relative="1" as="geometry">
+            <mxPoint x="-11" y="-25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Edges: Red Vertical -->
+        <mxCell id="e_4_1" edge="1" parent="1" source="n_4" target="n_1" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=1.5;endFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_pi0" value="\(\pi_0\)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#FF0000;fontSize=18;fontFamily=Times New Roman;" vertex="1" connectable="0" parent="e_4_1">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint x="-25" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_3" edge="1" parent="1" source="n_6" target="n_3" style="endArrow=classic;html=1;strokeColor=#FF0000;strokeWidth=1.5;endFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_pi1" value="\(\pi_1\)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#FF0000;fontSize=18;fontFamily=Times New Roman;" vertex="1" connectable="0" parent="e_6_3">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint x="25" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Edges: Brown Dashed -->
+        <mxCell id="e_4_5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;strokeColor=#808000;strokeWidth=1.5;dashed=1;endFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_t1" value="[1-t]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#808000;fontSize=16;fontFamily=Times New Roman;" vertex="1" connectable="0" parent="e_4_5">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_5_6" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;strokeColor=#808000;strokeWidth=1.5;dashed=1;endFill=1;">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_t" value="[t]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#808000;fontSize=16;fontFamily=Times New Roman;" vertex="1" connectable="0" parent="e_5_6">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

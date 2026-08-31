@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="QualityAssistant" version="20.1.0">
+  <diagram name="Page-1" id="spring-event-diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Nodes Row 1 -->
+        <mxCell id="n3" value="AbstractApplicationContext" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="ApplicationContext" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="ApplicationEventPublisher" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="560" y="40" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="ApplicationEvent" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="820" y="40" width="220" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Nodes Row 2 -->
+        <mxCell id="n4" value="ApplicationEventMulticaster" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="260" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="ApplicationListener" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="560" y="260" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Connection Points (Dots) -->
+        <mxCell id="dot1" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="147" y="97" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="dot3" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="477" y="257" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="dot2" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="517" y="287" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="dot4" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="737" y="257" width="6" height="6" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <!-- Inheritance: Abstract -> Context -->
+        <mxCell id="e1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=0;strokeColor=#000000;" edge="1" parent="1" source="n3" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Inheritance: Context -> Publisher -->
+        <mxCell id="e2" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=0;strokeColor=#000000;" edge="1" parent="1" source="n2" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Association: Abstract (Dot) -> Multicaster -->
+        <mxCell id="e3" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;endArrow=open;endFill=0;strokeColor=#000000;entryX=0.15;entryY=0;" edge="1" parent="1" source="dot1" target="n4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="103" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Dependency: Multicaster (Dot) -> Listener -->
+        <mxCell id="e4" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;dashed=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;endArrow=open;endFill=0;strokeColor=#000000;entryX=0;entryY=0.5;" edge="1" parent="1" source="dot2" target="n5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="523" y="290" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Dependency: Multicaster (Dot) -> Event -->
+        <mxCell id="e5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;dashed=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;endArrow=open;endFill=0;strokeColor=#000000;entryX=0.1;entryY=1;" edge="1" parent="1" source="dot3" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="257" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Dependency: Listener (Dot) -> Event -->
+        <mxCell id="e6" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jetLine=1;html=1;dashed=1;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;endArrow=open;endFill=0;strokeColor=#000000;entryX=0.6;entryY=1;" edge="1" parent="1" source="dot4" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="257" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

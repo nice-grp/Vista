@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" modified="2026-03-14T13:10:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="骚扰举报处理流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="30.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Report of Harassment" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450.0" y="100.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Is the complaint formal?" style="rounded=0;fontSize=28;shape=rhombus;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="375.0" y="240.0" width="450.0" height="200.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Informal Resolution Sought" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="900.0" y="300.0" width="260.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Resolve Informally" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="900.0" y="440.0" width="260.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Is Resolution Successful?" style="rounded=0;fontSize=28;shape=rhombus;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="850.0" y="580.0" width="360.0" height="180.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Formal Investigation Starts" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450.0" y="630.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Gather Information" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450.0" y="770.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Interview Complainant" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="30.0" y="910.0" width="260.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Interview Alleged Harasser" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="320.0" y="910.0" width="280.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Interview Witnesses" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="630.0" y="910.0" width="260.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Analyze Information" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450.0" y="1050.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Is Harassment Found?" style="rounded=0;fontSize=28;shape=rhombus;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="375.0" y="1190.0" width="450.0" height="200.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="Take Disciplinary Action" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="1460.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_14" value="No Action, Close Case" style="rounded=1;fontSize=28;shape=rectangle;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="700.0" y="1460.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_6_1" edge="1" parent="1" source="n_2" target="n_6" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_2" edge="1" parent="1" source="n_2" target="n_3" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_3" edge="1" parent="1" source="n_3" target="n_4" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5_4" edge="1" parent="1" source="n_4" target="n_5" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_14_5" edge="1" parent="1" source="n_5" target="n_14" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_6" edge="1" parent="1" source="n_5" target="n_6" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7_7" edge="1" parent="1" source="n_6" target="n_7" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_8_8" edge="1" parent="1" source="n_7" target="n_8" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_9_9" edge="1" parent="1" source="n_7" target="n_9" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_10_10" edge="1" parent="1" source="n_7" target="n_10" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_11_11" edge="1" parent="1" source="n_8" target="n_11" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_11_12" edge="1" parent="1" source="n_9" target="n_11" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_11_13" edge="1" parent="1" source="n_10" target="n_11" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_11_12_14" edge="1" parent="1" source="n_11" target="n_12" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12_13_15" edge="1" parent="1" source="n_12" target="n_13" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12_14_16" edge="1" parent="1" source="n_12" target="n_14" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;;fontSize=16;fontColor=#000000" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

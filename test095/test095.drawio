@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T20:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 起始节点 -->
+        <mxCell id="n_1" value="Start" style="rounded=1;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="430" y="20" width="140" height="60" as="geometry" />
+        </mxCell>
+        <!-- 核心决策节点 -->
+        <mxCell id="n_2" value="Fixes carbon?" style="rhombus;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="420" y="140" width="160" height="100" as="geometry" />
+        </mxCell>
+        <!-- 左侧分支 -->
+        <mxCell id="n_3" value="Energy from light?" style="rhombus;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200" y="280" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Photoautotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="10" y="300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Energy from inorganic oxidation?" style="rhombus;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200" y="440" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Chemoautotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="10" y="460" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Other autotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="210" y="600" width="140" height="60" as="geometry" />
+        </mxCell>
+        <!-- 右侧分支 -->
+        <mxCell id="n_8" value="Energy from light?" style="rhombus;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="640" y="280" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Photoheterotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="850" y="300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Energy from inorganic oxidation?" style="rhombus;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="640" y="440" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Chemoheterotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="850" y="460" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Other heterotroph" style="rounded=0;fontSize=12;fillColor=#ADD8E6;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="650" y="600" width="140" height="60" as="geometry" />
+        </mxCell>
+        <!-- 连接线 -->
+        <mxCell id="e1" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;strokeColor=#000000;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Yes" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=center;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="190" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="No" edge="1" parent="1" source="n_2" target="n_8" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=center;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-400" y="190" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 左侧细节连线 -->
+        <mxCell id="e4" value="Yes" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="No" edge="1" parent="1" source="n_3" target="n_5" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=right;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="Yes" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="No" edge="1" parent="1" source="n_5" target="n_7" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=right;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 右侧细节连线 -->
+        <mxCell id="e8" value="Yes" edge="1" parent="1" source="n_8" target="n_9" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="No" edge="1" parent="1" source="n_8" target="n_10" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=left;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="Yes" edge="1" parent="1" source="n_10" target="n_11" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;verticalAlign=bottom;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="No" edge="1" parent="1" source="n_10" target="n_12" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;align=left;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

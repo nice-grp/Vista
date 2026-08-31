@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T16:00:00" agent="diagramai" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="喂给AI的精准提示词（1:1还原DICOM图像转换流程图+去水印）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="100" y="40" width="800" height="60" as="geometry" />
+        </mxCell>
+        <!-- 开始：胶囊形，稍窄 -->
+        <mxCell id="n_1" value="开始" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="325" y="150" width="350" height="80" as="geometry" />
+        </mxCell>
+        <!-- 选择文件：直角矩形，稍窄 -->
+        <mxCell id="n_2" value="选择文件" style="rounded=0;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="325" y="280" width="350" height="80" as="geometry" />
+        </mxCell>
+        <!-- 获取数据：直角矩形，较宽 -->
+        <mxCell id="n_3" value="获取DICOM图像数据" style="rounded=0;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="275" y="410" width="450" height="80" as="geometry" />
+        </mxCell>
+        <!-- BMP储存：直角矩形，较宽，高度增加以适应换行 -->
+        <mxCell id="n_4" value="将图像数据储存在一个&lt;br&gt;BMP文件中" style="rounded=0;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="275" y="540" width="450" height="100" as="geometry" />
+        </mxCell>
+        <!-- 选择格式：直角矩形，稍窄 -->
+        <mxCell id="n_5" value="选择文件格式" style="rounded=0;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="325" y="690" width="350" height="80" as="geometry" />
+        </mxCell>
+        <!-- 转换格式：直角矩形，稍窄 -->
+        <mxCell id="n_6" value="转换成对应的图像格式" style="rounded=0;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="325" y="820" width="350" height="80" as="geometry" />
+        </mxCell>
+        <!-- 结束：胶囊形，与开始一致 -->
+        <mxCell id="n_7" value="结束" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;strokeWidth=1" vertex="1" parent="1">
+          <mxGeometry x="325" y="950" width="350" height="80" as="geometry" />
+        </mxCell>
+        <!-- 垂直箭头连接线 -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7" edge="1" parent="1" source="n_6" target="n_7" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

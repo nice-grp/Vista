@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net" modified="2026-03-11T13:29:44" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="有向状态图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="40.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="A" style="rounded=0;fontSize=36;shape=ellipse;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="650.0" y="180.0" width="100.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="B" style="rounded=0;fontSize=36;shape=ellipse;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="150.0" y="520.0" width="100.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=1.5;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="450" />
+              <mxPoint x="300" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_1_1" edge="1" parent="1" source="n_2" target="n_1" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classicThin;endFill=1;strokeWidth=1.5;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="750" />
+              <mxPoint x="50" y="400" />
+              <mxPoint x="400" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

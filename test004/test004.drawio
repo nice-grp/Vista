@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net" modified="2026-03-02T22:56:09" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="960" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="C++文件依赖图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="80.0" y="40.0" width="800.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="bial/inc/Superpixel.hpp" style="rounded=0;fontSize=28;fillColor=#C8C8C8;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="270.0" y="200.0" width="420.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="bial/src/Superpixel.cpp" style="rounded=0;fontSize=28;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="270.0" y="450.0" width="420.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000080;exitX=0.45;exitY=1;exitPerimeter=0;entryX=0.45;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_1_1" edge="1" parent="1" source="n_2" target="n_1" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000080;exitX=0.55;exitY=0;exitPerimeter=0;entryX=0.55;entryY=1;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

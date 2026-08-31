@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net" modified="2026-03-10T14:55:51" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="生成对抗网络（GAN）基本原理" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="30.0" width="1000.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="p&lt;sub&gt;data&lt;/sub&gt;(x)" style="rounded=0;fontSize=16;fillColor=#DBEAFE;strokeColor=#A4B0BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="150.0" width="120.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="x&lt;sub&gt;real&lt;/sub&gt;" style="rounded=0;fontSize=18;shape=ellipse;fillColor=#E0FFFF;strokeColor=#A8BFBF;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="260.0" y="150.0" width="100.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="" style="rounded=0;fontSize=10;shape=ellipse;fillColor=#000000;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="440.0" y="165.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="p&lt;sub&gt;θ&lt;/sub&gt;(z) latent noise" style="rounded=0;fontSize=16;fillColor=#DBEAFE;strokeColor=#A4B0BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="320.0" width="160.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="z&lt;sub&gt;in&lt;/sub&gt;" style="rounded=0;fontSize=18;shape=ellipse;fillColor=#E0FFFF;strokeColor=#A8BFBF;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="270.0" y="320.0" width="80.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="x&lt;sub&gt;fake&lt;/sub&gt;" style="rounded=0;fontSize=18;shape=ellipse;fillColor=#E0FFFF;strokeColor=#A8BFBF;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="480.0" y="320.0" width="100.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="" style="rounded=0;fontSize=10;shape=ellipse;fillColor=#000000;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="660.0" y="335.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="" style="rounded=0;fontSize=10;shape=ellipse;fillColor=#FFA500;strokeColor=#BF7C00;fontColor=#FFA500;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="780.0" y="250.0" width="20.0" height="20.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="x" style="rounded=0;fontSize=18;shape=ellipse;fillColor=#E0FFFF;strokeColor=#A8BFBF;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="880.0" y="235.0" width="80.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="real?" style="rounded=0;fontSize=18;fillColor=#DBEAFE;strokeColor=#A4B0BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1080.0" y="235.0" width="80.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5_2" edge="1" parent="1" source="n_4" target="n_5" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_3" edge="1" parent="1" source="n_5" target="n_6" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="G(x) generator">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_7_4" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_8_5" edge="1" parent="1" source="n_3" target="n_8" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=none;dashed=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_8_6" edge="1" parent="1" source="n_7" target="n_8" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=none;endArrow=none;dashed=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_9_7" edge="1" parent="1" source="n_8" target="n_9" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_8" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="D(x) discriminator">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

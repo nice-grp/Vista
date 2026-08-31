@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="QualityAssistance" version="20.1.0">
+  <diagram name="BurgerOrderFlow" id="fixed_diagram">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Start Node -->
+        <mxCell id="n_1" value="Start" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="40" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Order Burger Node -->
+        <mxCell id="n_2" value="Order&lt;br&gt;burger" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="130" width="120" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Want Fries Decision -->
+        <mxCell id="n_3" value="Want fries?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="295" y="240" width="150" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Order Fries Node -->
+        <mxCell id="n_4" value="Order fries" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="510" y="245" width="120" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Want Drink Decision -->
+        <mxCell id="n_5" value="Want drink?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="295" y="380" width="150" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Order Drink Node -->
+        <mxCell id="n_6" value="Order drink" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="510" y="385" width="120" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Pay Cashier Node -->
+        <mxCell id="n_7" value="Pay cashier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="520" width="120" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- End Node -->
+        <mxCell id="n_8" value="End" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#FFFF00;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=16;fontFamily=Helvetica;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="310" y="630" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Connections (Edges) -->
+        <mxCell id="e1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e2" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Want Fries? Yes Branch -->
+        <mxCell id="e3" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;fontStyle=1" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="-0.2" y="0" relative="1" as="geometry">
+            <mxPoint x="5" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Want Fries? No Branch -->
+        <mxCell id="e4" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;fontStyle=1" vertex="1" connectable="0" parent="e4">
+          <mxGeometry x="-0.2" y="0" relative="1" as="geometry">
+            <mxPoint x="15" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Order Fries Loop Back (Diagonal) -->
+        <mxCell id="e5" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;" edge="1" parent="1" source="n_4" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Want Drink? Yes Branch -->
+        <mxCell id="e6" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_5" target="n_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;fontStyle=1" vertex="1" connectable="0" parent="e6">
+          <mxGeometry x="-0.2" y="0" relative="1" as="geometry">
+            <mxPoint x="5" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Want Drink? No Branch -->
+        <mxCell id="e7" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_5" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;fontStyle=1" vertex="1" connectable="0" parent="e7">
+          <mxGeometry x="-0.2" y="0" relative="1" as="geometry">
+            <mxPoint x="15" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Order Drink Loop Back (Diagonal) -->
+        <mxCell id="e8" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;" edge="1" parent="1" source="n_6" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Final Step -->
+        <mxCell id="e9" style="edgeStyle=none;rounded=0;html=1;strokeWidth=3;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_7" target="n_8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

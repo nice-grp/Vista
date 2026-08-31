@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T15:00:00" agent="layout-assistant" version="20.1.0">
+  <diagram name="Page-1" id="fixed_layout">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 节点：建立质量管理小组 -->
+        <mxCell id="n_1" value="建立质量管理小组" style="rounded=1;arcSize=50;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 节点：针对质量问题 -->
+        <mxCell id="n_2" value="针对质量问题" style="rounded=0;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="150" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 节点：质量检查 -->
+        <mxCell id="n_3" value="质量检查" style="rhombus;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="290" y="270" width="220" height="100" as="geometry" />
+        </mxCell>
+        <!-- 节点：质量奖励 -->
+        <mxCell id="n_4" value="质量奖励" style="rounded=0;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="450" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 节点：质量处罚 -->
+        <mxCell id="n_5" value="质量处罚" style="rounded=0;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="560" y="450" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 节点：奖惩公示 -->
+        <mxCell id="n_6" value="奖惩公示" style="rounded=0;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="590" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 节点：结束 -->
+        <mxCell id="n_7" value="结束" style="rounded=1;arcSize=50;fontSize=16;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300" y="710" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 连线：1->2 -->
+        <mxCell id="e_1" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：2->3 -->
+        <mxCell id="e_2" edge="1" parent="1" source="n_2" target="n_3" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：3->4 (合格) -->
+        <mxCell id="e_3" value="合格" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontSize=14;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连线：3->5 (不合格) -->
+        <mxCell id="e_4" value="不合格" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;entryX=0.5;entryY=0;exitX=1;exitY=0.5;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry x="-0.6" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="320" />
+            </Array>
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连线：4->6 -->
+        <mxCell id="e_5" edge="1" parent="1" source="n_4" target="n_6" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：5->6 -->
+        <mxCell id="e_6" edge="1" parent="1" source="n_5" target="n_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;entryX=1;entryY=0.5;exitX=0.5;exitY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 连线：6->7 -->
+        <mxCell id="e_7" edge="1" parent="1" source="n_6" target="n_7" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线：6->2 (重点问题回环) -->
+        <mxCell id="e_8" value="重点问题" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;entryX=0;entryY=0.5;exitX=0;exitY=0.5;fontSize=14;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="n_6" target="n_2">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="620" />
+              <mxPoint x="180" y="180" />
+            </Array>
+            <mxPoint x="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net" modified="2026-03-03T17:32:40" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="940" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="940" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="对象引用图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="70.0" y="20.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+        <!-- Level 1 -->
+        <mxCell id="n_1" value="&amp;o1" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="430" y="100" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- Level 2 -->
+        <mxCell id="n_2" value="&amp;o2" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="180" y="280" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="&amp;o22" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="430" y="280" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="&amp;o34" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="680" y="280" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- Level 3 -->
+        <mxCell id="n_5" value="&amp;o3" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="50" y="460" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="&amp;o6" style="shape=ellipse;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="310" y="460" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- Edges -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=none;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="doc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_3" edge="1" parent="1" source="n_1" target="n_3" style="edgeStyle=none;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="doc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_4" edge="1" parent="1" source="n_1" target="n_4" style="edgeStyle=none;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="doc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_5" edge="1" parent="1" source="n_2" target="n_5" style="edgeStyle=none;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_6" edge="1" parent="1" source="n_2" target="n_6" style="edgeStyle=none;rounded=0;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=14;fontColor=#000000" value="title">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net" modified="2026-03-18T14:30:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Nodes -->
+        <mxCell id="n_1" value="发起人" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E5E7EB;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap;arcSize=50" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="部门主管" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="280" y="100" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="部门总监" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="530" y="100" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="增加审批人员&lt;br&gt;(可以多人)" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="280" y="260" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="增加人员部门总监" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="530" y="260" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="会计经理" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="780" y="100" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="转派审核" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1030" y="100" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="财务行政总监" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1030" y="260" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="GM" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#32CD32;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1280" y="100" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="推送流程结束给到招标小组" style="rounded=1;fontSize=16;shape=rectangle;fillColor=#E5E7EB;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.0;html=1;whiteSpace=wrap;arcSize=50" vertex="1" parent="1">
+          <mxGeometry x="1530" y="100" width="280" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_4" edge="1" parent="1" source="n_1" target="n_4" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_6" edge="1" parent="1" source="n_3" target="n_6" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5" edge="1" parent="1" source="n_4" target="n_5" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6" edge="1" parent="1" source="n_5" target="n_6" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_7" edge="1" parent="1" source="n_6" target="n_7" style="html=1;rounded=0;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_8" edge="1" parent="1" source="n_6" target="n_8" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="995" y="130" />
+              <mxPoint x="995" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_8_9" edge="1" parent="1" source="n_8" target="n_9" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_9_10" edge="1" parent="1" source="n_9" target="n_10" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_1_loop" edge="1" parent="1" source="n_9" target="n_1" style="html=1;edgeStyle=none;rounded=1;curved=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="450" />
+              <mxPoint x="130" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

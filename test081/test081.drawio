@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T00:00:00" agent="QualityControlAssistant" version="20.1.0">
+  <diagram name="Page-1" id="consensus-flow">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Nodes -->
+        <!-- Left Column Center X: 180 -->
+        <mxCell id="n_1" value="Previous consensus" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="40" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Make an edit" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="200" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Was the article edited further?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="280" height="140" as="geometry" />
+        </mxCell>
+        
+        <!-- Right Column Center X: 640 -->
+        <mxCell id="n_6" value="Seek the compromise" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="530" y="200" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Do you agree with the change?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="500" y="400" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="New consensus" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#4CAF50;strokeColor=#2E7D32;fontColor=#000000;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="530" y="700" width="220" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_3_label" value="Wait" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_2_3">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="30" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_3_5" edge="1" parent="1" source="n_3" target="n_5" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_5_label" value="Yes" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_3_5">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_3_4" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_label" value="No" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_3_4">
+          <mxGeometry x="0.4" relative="1" as="geometry">
+            <mxPoint x="-20" y="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_5_6" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_label" value="Disagree" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_5_6">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="45" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_6_2" edge="1" parent="1" source="n_6" target="n_2" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_2_label" value="Implement" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_6_2">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_5_4" edge="1" parent="1" source="n_5" target="n_4" style="endArrow=block;html=1;rounded=0;strokeColor=#757575;strokeWidth=1;edgeStyle=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_4_label" value="Agree" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#757575;fontFamily=Arial;fontSize=13;" vertex="1" connectable="0" parent="e_5_4">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="35" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

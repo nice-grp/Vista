@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00.000Z" agent="Manual-Fix" version="20.1.0">
+  <diagram name="Page-1" id="fixed-diagram">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 绿色细外边框 -->
+        <mxCell id="border" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#4CAF50;strokeWidth=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="10" width="980" height="580" as="geometry" />
+        </mxCell>
+        <!-- 标题 -->
+        <mxCell id="diagram_title" value="Split paths in recruiting process" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="120" y="60" width="400" height="50" as="geometry" />
+        </mxCell>
+        <!-- 决策节点 -->
+        <mxCell id="n_1" value="Development role?" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;fillColor=#87CEEB;strokeColor=#87CEEB;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="180" height="100" as="geometry" />
+        </mxCell>
+        <!-- 分支标签 No -->
+        <mxCell id="n_2" value="No" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=16;fillColor=#FFFFFF;strokeColor=#A0A0A0;fontColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="190" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- 分支标签 Yes -->
+        <mxCell id="n_3" value="Yes" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=16;fillColor=#FFFFFF;strokeColor=#A0A0A0;fontColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="300" y="390" width="80" height="80" as="geometry" />
+        </mxCell>
+        <!-- 中间操作节点 (矩形) -->
+        <mxCell id="n_5" value="On-site Testing" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fillColor=#FFFFFF;strokeColor=#A0A0A0;fontColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="500" y="190" width="160" height="80" as="geometry" />
+        </mxCell>
+        <!-- 核心操作节点 (胶囊形) -->
+        <mxCell id="n_4" value="Final Interview" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;align=center;verticalAlign=middle;arcSize=50;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="750" y="190" width="150" height="80" as="geometry" />
+        </mxCell>
+        <!-- 连接线: 输入 -->
+        <mxCell id="e_input" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;endFill=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="230" as="sourcePoint" />
+            <mxPoint x="40" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连接线: Decision -> No -->
+        <mxCell id="e_1_2" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="230" as="sourcePoint" />
+            <mxPoint x="300" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连接线: Decision -> Yes (折线) -->
+        <mxCell id="e_1_3" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="n_1" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="280" as="sourcePoint" />
+            <mxPoint x="300" y="430" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="130" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 连接线: No -> Testing -->
+        <mxCell id="e_2_5" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n_2" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="230" as="sourcePoint" />
+            <mxPoint x="500" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连接线: Yes -> Testing (折线进入底部) -->
+        <mxCell id="e_3_5" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="430" as="sourcePoint" />
+            <mxPoint x="580" y="430" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="580" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 连接线: Testing -> Interview -->
+        <mxCell id="e_5_4" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#A0A0A0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="n_5" target="n_4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="230" as="sourcePoint" />
+            <mxPoint x="750" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

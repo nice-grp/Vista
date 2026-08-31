@@ -1,0 +1,149 @@
+<mxfile host="app.diagrams.net" modified="2026-03-13T13:16:43" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1040" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="供应链管理流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="580.0" y="20.0" width="640.0" height="40.0" as="geometry" />
+        </mxCell>
+        <!-- Level 0: Root (Center: 900) -->
+        <mxCell id="n_1" value="Supply Chain Management" style="rounded=1;fontSize=32;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="750.0" y="80.0" width="300.0" height="80.0" as="geometry" />
+        </mxCell>
+        <!-- Level 1 (Centers: 300, 900, 1500) -->
+        <mxCell id="n_2" value="Manage Suppliers" style="rounded=1;fontSize=28;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="190.0" y="220.0" width="220.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Inventory Control" style="rounded=1;fontSize=28;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="790.0" y="220.0" width="220.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Order Processing" style="rounded=1;fontSize=28;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1390.0" y="220.0" width="220.0" height="70.0" as="geometry" />
+        </mxCell>
+        <!-- Level 2 (Horizontal groups centered under Level 1) -->
+        <mxCell id="n_5" value="Evaluate Suppliers" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="10.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Select Suppliers" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="210.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Negotiate Contracts" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Monitor Inventory Levels" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="610.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Forecast Demand" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="810.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Replenish Stock" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1010.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Receive Orders" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1210.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Fulfill Orders" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1410.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="Ship Orders" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1610.0" y="380.0" width="180.0" height="70.0" as="geometry" />
+        </mxCell>
+        <!-- Level 3 (Vertical under Level 2) -->
+        <mxCell id="n_14" value="Quality Checks" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="10.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_15" value="Build Relationships" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="210.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_16" value="Establish Terms" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="410.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_17" value="Adjust Inventory" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="610.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_18" value="Analyze Market Trends" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="810.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_19" value="Order from Suppliers" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1010.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_20" value="Verify Order Details" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1210.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_21" value="Assemble Products" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1410.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_22" value="Arrange Logistics" style="rounded=1;fontSize=20;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1610.0" y="540.0" width="180.0" height="60.0" as="geometry" />
+        </mxCell>
+        <!-- Edges L0 to L1 (Slanted) -->
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=none;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Manage Suppliers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_3" edge="1" parent="1" source="n_1" target="n_3" style="edgeStyle=none;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Inventory Control">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_4" edge="1" parent="1" source="n_1" target="n_4" style="edgeStyle=none;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Order Processing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Edges L1 to L2 (Slanted) -->
+        <mxCell id="e_2_5" edge="1" parent="1" source="n_2" target="n_5" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Evaluate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_6" edge="1" parent="1" source="n_2" target="n_6" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Select">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_7" edge="1" parent="1" source="n_2" target="n_7" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Negotiate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_8" edge="1" parent="1" source="n_3" target="n_8" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Monitor Inventory Levels">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_9" edge="1" parent="1" source="n_3" target="n_9" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Forecast Demand">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_10" edge="1" parent="1" source="n_3" target="n_10" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Replenish Stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_11" edge="1" parent="1" source="n_4" target="n_11" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Receive Orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_12" edge="1" parent="1" source="n_4" target="n_12" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Fulfill Orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_13" edge="1" parent="1" source="n_4" target="n_13" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Ship Orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Edges L2 to L3 (Vertical) -->
+        <mxCell id="e_5_14" edge="1" parent="1" source="n_5" target="n_14" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Quality Checks">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_15" edge="1" parent="1" source="n_6" target="n_15" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Build Relationships">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_16" edge="1" parent="1" source="n_7" target="n_16" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Establish Terms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_17" edge="1" parent="1" source="n_8" target="n_17" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Adjust Inventory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_18" edge="1" parent="1" source="n_9" target="n_18" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Analyze Market Trends">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_19" edge="1" parent="1" source="n_10" target="n_19" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Order from Suppliers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_11_20" edge="1" parent="1" source="n_11" target="n_20" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Verify Order Details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12_21" edge="1" parent="1" source="n_12" target="n_21" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Assemble Products">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_13_22" edge="1" parent="1" source="n_13" target="n_22" style="edgeStyle=none;html=1;startArrow=none;endArrow=classicThin;endFill=1;strokeColor=#000000;labelBackgroundColor=#F5F5F5;fontColor=#666666" value="Arrange Logistics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

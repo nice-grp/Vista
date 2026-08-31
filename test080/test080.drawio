@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="QualityAssistance" version="21.0.0">
+  <diagram name="StoreCheckOut">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title Area -->
+        <mxCell id="title" value="Store Check-out Process" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=28;fontStyle=1;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="250" y="20" width="400" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="anno_title" value="Title" style="rounded=1;arcSize=20;fontSize=14;fillColor=#FFD700;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="670" y="25" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_title" edge="1" parent="1" source="anno_title" target="title" style="endArrow=classic;html=1;strokeColor=#000000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Main Vertical Flow -->
+        <mxCell id="n_start" value="Start" style="rounded=1;arcSize=50;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="100" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_greet" value="Greet customer" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="200" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_scan" value="Scan items" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="300" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_total" value="Tell customer the total" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="400" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_dec1" value="Credit card or cash?" style="rhombus;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="500" width="180" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Left Branch (Credit Card) -->
+        <mxCell id="n_scan_card" value="Scan card" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="620" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_pass" value="Pass?" style="rhombus;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="720" width="140" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Right Branch (Cash) -->
+        <mxCell id="n_take_cash" value="Take cash payment" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="660" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Bottom Flow -->
+        <mxCell id="n_receipt" value="Give receipt" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="850" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_thank" value="Thank customer" style="rounded=1;arcSize=10;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="940" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_end" value="End" style="rounded=1;arcSize=50;fontSize=14;fillColor=#6a5acd;strokeColor=none;fontColor=#ffffff;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1030" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Connections -->
+        <mxCell id="e1" edge="1" parent="1" source="n_start" target="n_greet" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_greet" target="n_scan" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_scan" target="n_total" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_total" target="n_dec1" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e5" value="credit card" edge="1" parent="1" source="n_dec1" target="n_scan_card" style="endArrow=classic;html=1;strokeColor=#000000;exitX=0;exitY=0.5;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry x="-0.4" y="-10" relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_scan_card" target="n_pass" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        
+        <mxCell id="e7" value="Yes" edge="1" parent="1" source="n_pass" target="n_receipt" style="endArrow=classic;html=1;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry x="-0.6" y="10" relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="No" edge="1" parent="1" source="n_pass" target="n_take_cash" style="endArrow=classic;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry x="-0.7" y="-10" relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e9" value="cash" edge="1" parent="1" source="n_dec1" target="n_take_cash" style="endArrow=classic;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry x="-0.4" y="10" relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e10" edge="1" parent="1" source="n_take_cash" target="n_receipt" style="endArrow=classic;html=1;strokeColor=#000000;exitX=0.5;exitY=1;entryX=1;entryY=0.5;edgeStyle=orthogonalEdgeStyle;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_receipt" target="n_thank" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n_thank" target="n_end" style="endArrow=classic;html=1;strokeColor=#000000;"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- Flowchart Key -->
+        <mxCell id="key_bg" value="" style="rounded=1;arcSize=15;fillColor=#e6e6fa;strokeColor=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="300" width="240" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="key_header" value="Flowchart Key" style="text;html=1;align=center;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="315" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="k1" value="Start/End" style="rounded=1;arcSize=50;fillColor=#6a5acd;fontColor=#ffffff;html=1;fontSize=13;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="740" y="360" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="k2" value="Action/Task" style="rounded=1;arcSize=10;fillColor=#6a5acd;fontColor=#ffffff;html=1;fontSize=13;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="740" y="430" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="k3" value="Decision" style="rhombus;fillColor=#6a5acd;fontColor=#ffffff;html=1;fontSize=13;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="740" y="500" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="k4" value="Control flow ←" style="text;html=1;align=center;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="740" y="590" width="140" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Key Annotation -->
+        <mxCell id="anno_key" value="Key" style="rounded=1;arcSize=20;fontSize=14;fillColor=#FFD700;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="445" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_key" edge="1" parent="1" source="anno_key" target="key_bg" style="endArrow=classic;html=1;strokeColor=#000000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Author and Date Area -->
+        <mxCell id="author" value="J. Smith 8/9/2009" style="text;html=1;align=right;verticalAlign=middle;fontSize=15;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="700" y="980" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="anno_date" value="Name and Date" style="rounded=1;arcSize=20;fontSize=14;fillColor=#FFD700;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;" vertex="1" parent="1">
+          <mxGeometry x="930" y="975" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_date" edge="1" parent="1" source="anno_date" target="author" style="endArrow=classic;html=1;strokeColor=#000000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

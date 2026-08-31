@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T15:08:20" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1" id="chart_layout_fixed">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 主流程节点 -->
+        <mxCell id="n_1" value="Start" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="70" y="40" width="100" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_2" value="Read A" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="70" y="140" width="100" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_3" value="A≥P?" style="fontSize=16;shape=rhombus;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="60" y="250" width="120" height="80" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_4" value="Print Ticket" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="260" y="265" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_5" value="A=P?" style="fontSize=16;shape=rhombus;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="460" y="250" width="120" height="80" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_6" value="Dispense Change" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="450" y="400" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_7" value="Stop" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="470" y="540" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 图例区域 (Legend) -->
+        <mxCell id="legend_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="40" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_title" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="680" y="45" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="A = Money received from customer" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="695" y="85" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="P = Price of ticket" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="695" y="120" width="260" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- 连线关系 -->
+        <mxCell id="e_1" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e_2" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- No 循环回 Read A -->
+        <mxCell id="e_3_no" edge="1" parent="1" source="n_3" target="n_2" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="290" />
+              <mxPoint x="20" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_no1" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;" vertex="1" connectable="0" parent="e_3_no">
+          <mxGeometry x="-0.7" relative="1" as="geometry">
+            <mxPoint x="-15" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_4_yes" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_yes1" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;" vertex="1" connectable="0" parent="e_4_yes">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- No 分支到 Dispense Change -->
+        <mxCell id="e_7_no" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_no2" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;" vertex="1" connectable="0" parent="e_7_no">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <mxPoint x="-15" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Dispense Change 到 Stop -->
+        <mxCell id="e_8" edge="1" parent="1" source="n_6" target="n_7" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Yes 分支绕过 Dispense Change 到 Stop -->
+        <mxCell id="e_6_yes" edge="1" parent="1" source="n_5" target="n_7" style="endArrow=classic;html=1;rounded=0;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="290" />
+              <mxPoint x="620" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_yes2" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;" vertex="1" connectable="0" parent="e_6_yes">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" modified="2026-03-04T14:16:46" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="960" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="SAT Problem Solving Process" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A;shadow=1;shadowColor=#AAAAAA;" vertex="1" parent="1">
+          <mxGeometry x="80.0" y="220.0" width="800.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Combinatorial&lt;br/&gt;Problem" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="80.0" y="350.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Boolean&lt;br/&gt;Expression(s)" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="370.0" y="350.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Conjuctive&lt;br/&gt;Normal Forms" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="660.0" y="350.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="SAT&lt;br/&gt;Solvers" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="660.0" y="530.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Assignment of&lt;br/&gt;Variable(s)" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="370.0" y="530.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Problem&lt;br/&gt;Solution" style="rounded=1;arcSize=12;fontSize=20;fillColor=#B4B4FF;strokeColor=#000000;fontColor=#00008B;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="80.0" y="530.0" width="220.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#0000FF;strokeWidth=8;shadow=1;shadowColor=#AAAAAA;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#0000FF;strokeWidth=8;shadow=1;shadowColor=#AAAAAA;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_6" edge="1" parent="1" source="n_3" target="n_6" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#0000FF;strokeWidth=8;shadow=1;shadowColor=#AAAAAA;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_5" edge="1" parent="1" source="n_6" target="n_5" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#0000FF;strokeWidth=8;shadow=1;shadowColor=#AAAAAA;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_4" edge="1" parent="1" source="n_5" target="n_4" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#0000FF;strokeWidth=8;shadow=1;shadowColor=#AAAAAA;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

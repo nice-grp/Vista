@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" modified="2026-03-09T14:15:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1040" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Finite State Machine Diagram" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="150" y="40" width="800" height="60" as="geometry" />
+        </mxCell>
+        <!-- Nodes -->
+        <mxCell id="n_S" value="S&#10;Shift = 1" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="120" y="200" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_A" value="A&#10;Add = 1" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="480" y="200" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_I" value="I&#10;Init = 1" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="840" y="200" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_C" value="C" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="480" y="450" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_E" value="E&#10;Done = 1" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="840" y="450" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_Others" value="Others" style="ellipse;fontSize=24;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="480" y="700" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_Reset" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1040" y="475" width="25" height="25" as="geometry" />
+        </mxCell>
+        <!-- Edges -->
+        <mxCell id="e_C_S" value="1" style="edgeStyle=none;html=1;exitX=0;exitY=0;entryX=1;entryY=1;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom" edge="1" parent="1" source="n_C" target="n_S">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_C_A" value="LSB = 1" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;labelPosition=right;align=left" edge="1" parent="1" source="n_C" target="n_n_A">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="450" as="sourcePoint" />
+            <mxPoint x="550" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_C_E" value="01" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;verticalAlign=bottom" edge="1" parent="1" source="n_C" target="n_E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_C_I" value="1" style="edgeStyle=none;html=1;exitX=1;exitY=0;entryX=0;entryY=1;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;verticalAlign=bottom" edge="1" parent="1" source="n_C" target="n_I">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_S_C" value="LSB/Stop = 00" style="edgeStyle=curved=1;html=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top" edge="1" parent="1" source="n_S" target="n_C">
+          <mxGeometry x="-0.1" y="20" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="490" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_A_S" value="1" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;verticalAlign=bottom" edge="1" parent="1" source="n_A" target="n_S">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_E_I" value="Start = 1" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;labelPosition=right;align=left" edge="1" parent="1" source="n_E" target="n_I">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_E_E" value="Start = 0" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top" edge="1" parent="1" source="n_E" target="n_E">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="600" />
+              <mxPoint x="1020" y="600" />
+              <mxPoint x="1020" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_Others_E" value="1" style="edgeStyle=none;html=1;exitX=1;exitY=0;entryX=0;entryY=1;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;verticalAlign=bottom" edge="1" parent="1" source="n_Others" target="n_E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Reset" value="Reset" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1.2;endArrow=block;endFill=1;fontSize=20;verticalAlign=bottom" edge="1" parent="1" source="n_Reset" target="n_E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

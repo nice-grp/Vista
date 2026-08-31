@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T12:00:00" agent="Mozilla/5.0" version="21.0.0">
+  <diagram name="Consensus Process Corrected">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Nodes -->
+        <!-- Previous Consensus -->
+        <mxCell id="n1" value="Previous consensus" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#43A047;strokeColor=#2E7D32;fontColor=#000000;fontSize=14;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="100" y="40" width="200" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Make an edit -->
+        <mxCell id="n2" value="Make an edit" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="100" y="220" width="200" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Seek the compromise -->
+        <mxCell id="n3" value="Seek the compromise" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="460" y="220" width="200" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Was the article edited further? -->
+        <mxCell id="n4" value="Was the article&#xa;edited further?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="70" y="420" width="260" height="140" as="geometry" />
+        </mxCell>
+        
+        <!-- Do you agree with the change? -->
+        <mxCell id="n5" value="Do you agree with&#xa;the change?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#81C784;fontColor=#000000;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="430" y="420" width="260" height="140" as="geometry" />
+        </mxCell>
+        
+        <!-- New consensus -->
+        <mxCell id="n6" value="New consensus" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#43A047;strokeColor=#2E7D32;fontColor=#000000;fontSize=14" vertex="1" parent="1">
+          <mxGeometry x="100" y="740" width="200" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Edges -->
+        <!-- Previous -> Make edit -->
+        <mxCell id="e1" value="" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=1.5;" edge="1" parent="1" source="n1" target="n2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Make edit -> Seek compromise (Implement) -->
+        <mxCell id="e2" value="Implement" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#7F7F7F;labelBackgroundColor=none;fontSize=12;" edge="1" parent="1" source="n2" target="n3">
+          <mxGeometry x="-0.0625" y="-15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Make edit -> Was edited (Wait) -->
+        <mxCell id="e3" value="Wait" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#7F7F7F;labelBackgroundColor=none;strokeWidth=1.5;" edge="1" parent="1" source="n2" target="n4">
+          <mxGeometry x="0.1" y="20" relative="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Was edited -> Agree? (Yes) -->
+        <mxCell id="e4" value="Yes" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#7F7F7F;labelBackgroundColor=none;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry x="0" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Was edited -> New consensus (No) -->
+        <mxCell id="e5" value="No" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#7F7F7F;labelBackgroundColor=none;strokeWidth=1.5;" edge="1" parent="1" source="n4" target="n6">
+          <mxGeometry x="0.1" y="20" relative="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Agree -> New consensus (Agree) -->
+        <mxCell id="e6" value="Agree" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;fontColor=#7F7F7F;labelBackgroundColor=none;strokeWidth=1.5;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry x="-0.15" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="560" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Agree -> Seek compromise (Disagree) -->
+        <mxCell id="e7" value="Disagree" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontColor=#7F7F7F;labelBackgroundColor=none;strokeWidth=1.5;" edge="1" parent="1" source="n5" target="n3">
+          <mxGeometry x="0.1" y="20" relative="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Seek compromise -> Make edit Loop (Implement Top) -->
+        <mxCell id="e8" value="Implement" style="endArrow=classic;html=1;rounded=0;strokeColor=#999999;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;fontColor=#7F7F7F;labelBackgroundColor=none;strokeWidth=1.5;" edge="1" parent="1" source="n3" target="n2">
+          <mxGeometry x="0.25" y="-15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="560" y="160" />
+              <mxPoint x="200" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

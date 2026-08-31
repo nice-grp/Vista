@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T10:00:00.000Z" agent="Mozilla/5.0" version="21.0.0">
+  <diagram id="OrderFlow" name="订单评价流程">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Nodes -->
+        <!-- 开始节点: 胶囊形 -->
+        <mxCell id="start" value="开始" style="html=1;whiteSpace=wrap;rounded=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="40" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 查看订单: 直角矩形 -->
+        <mxCell id="view_order" value="查看订单" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="140" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 是否完成: 菱形 -->
+        <mxCell id="check_done" value="是否完成？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="310" y="240" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- 完成订单: 直角矩形 -->
+        <mxCell id="complete_order" value="完成订单" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="520" y="255" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 评价订单: 直角矩形 -->
+        <mxCell id="evaluate_order" value="评价订单" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="380" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 平台审核: 菱形 -->
+        <mxCell id="check_audit" value="平台审核" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="310" y="480" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- 展示评价: 直角矩形 -->
+        <mxCell id="show_eval" value="展示评价" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="620" width="120" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- 结束节点: 胶囊形 -->
+        <mxCell id="end" value="结束" style="html=1;whiteSpace=wrap;rounded=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="320" y="720" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <!-- 开始 -> 查看订单 -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="start" target="view_order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 查看订单 -> 是否完成 -->
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="view_order" target="check_done">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 是否完成 -> 完成订单 (No) -->
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="check_done" target="complete_order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;fontSize=13;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="-0.2" y="0" relative="1" as="geometry">
+            <mxPoint x="5" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 完成订单 -> 查看订单 (回环) -->
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="complete_order" target="view_order">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 是否完成 -> 评价订单 (Yes) -->
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="check_done" target="evaluate_order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;fontSize=13;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="-0.3" y="0" relative="1" as="geometry">
+            <mxPoint x="20" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 评价订单 -> 平台审核 -->
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="evaluate_order" target="check_audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 平台审核 -> 评价订单 (No 回环) -->
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="check_audit" target="evaluate_order">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="520" />
+              <mxPoint x="500" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t3" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;fontSize=13;" vertex="1" connectable="0" parent="e7">
+          <mxGeometry x="-0.7" y="0" relative="1" as="geometry">
+            <mxPoint x="15" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 平台审核 -> 展示评价 (Yes) -->
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="check_audit" target="show_eval">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#000000;fontSize=13;" vertex="1" connectable="0" parent="e8">
+          <mxGeometry x="-0.3" y="0" relative="1" as="geometry">
+            <mxPoint x="20" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 展示评价 -> 结束 -->
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="show_eval" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

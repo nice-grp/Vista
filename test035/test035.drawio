@@ -1,0 +1,84 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Real Estate Lease Flow" id="0">
+    <mxGraphModel dx="2042" dy="2122" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="fillColor=none;strokeColor=none;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="1300" width="1000" x="-150" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;fontStyle=1" value="Start" vertex="1">
+          <mxGeometry height="60" width="200" x="400" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=16;" value="Is the property ready?" vertex="1">
+          <mxGeometry height="120" width="240" x="380" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;" value="Prepare Property" vertex="1">
+          <mxGeometry height="60" width="200" x="400" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;" value="Draft Lease Agreement" vertex="1">
+          <mxGeometry height="60" width="200" x="400" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=16;" value="Review Terms with Tenant" vertex="1">
+          <mxGeometry height="120" width="240" x="380" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;" value="Amend Lease Agreement" vertex="1">
+          <mxGeometry height="60" width="200" x="760" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;" value="Sign Lease Agreement" vertex="1">
+          <mxGeometry height="60" width="200" x="400" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;" value="Lease Agreement Complete" vertex="1">
+          <mxGeometry height="60" width="240" x="380" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;fontSize=18;fontStyle=1" value="End" vertex="1">
+          <mxGeometry height="60" width="200" x="400" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="n_3" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="n_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_2" style="edgeStyle=curvedEdgeStyle;curved=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#000000;labelBackgroundColor=none;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="n_4" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="240" />
+              <mxPoint x="280" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="n_6" value="Agreed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#000000;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n_9" value="Revisions Needed">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_9" style="edgeStyle=curvedEdgeStyle;curved=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.85;entryY=0.15;entryDx=0;entryDy=0;entryPerimeter=0;" target="n_5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="620" />
+              <mxPoint x="600" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="n_8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="QualityInspector" version="21.0.0">
+  <diagram name="Page-1" id="diagram_id">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Nodes Section -->
+        <mxCell id="n1" value="脂滴 (LDs)" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="40" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="溶酶体" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="40" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="自噬小体" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="150" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="自噬溶酶体" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="270" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="游离脂肪酸&lt;br&gt;FFAs" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="380" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="线粒体" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="β氧化功能&lt;br&gt;ATP" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="620" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="激活ILK-Akt通路" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="620" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="促进肾癌细胞增殖、&lt;br&gt;迁移" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="780" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" value="促进肾癌产生获得性&lt;br&gt;索拉非尼耐药" style="rounded=1;arcSize=50;fontSize=22;fillColor=#FFF200;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1.5;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="780" width="320" height="80" as="geometry" />
+        </mxCell>
+        <!-- Edges Section -->
+        <mxCell id="e1" edge="1" parent="1" source="n1" target="n3" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n2" target="n4" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n3" target="n4" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n4" target="n5" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n5" target="n6" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n6" target="n7" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n6" target="n8" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n7" target="n9" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n7" target="n10" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n8" target="n9" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n8" target="n10" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T19:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="阶乘计算流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="80" y="20" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Start" style="rounded=1;arcSize=50;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="80" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Read N" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="200" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="M = 1&#10;F = 1" style="rounded=0;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="320" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="F = F * M" style="rounded=0;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="440" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="M == N?" style="rhombus;whiteSpace=wrap;html=1;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="580" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Print F" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="740" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="End" style="rounded=1;arcSize=50;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="180" y="860" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="M = M + 1" style="rounded=0;fontSize=20;fillColor=#E5E5E5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;shadow=1;html=1;whiteSpace=wrap;fontFamily=Times New Roman" vertex="1" parent="1">
+          <mxGeometry x="480" y="440" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;labelBackgroundColor=none;fontFamily=Times New Roman;fontSize=16;" value="yes">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6" edge="1" parent="1" source="n_6" target="n_7" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7" edge="1" parent="1" source="n_5" target="n_8" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=none;fontFamily=Times New Roman;fontSize=16;" value="no">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="20" as="offset" />
+            <Array as="points">
+              <mxPoint x="580" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_8" edge="1" parent="1" source="n_8" target="n_4" style="endArrow=block;endFill=1;html=1;strokeColor=#000000;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

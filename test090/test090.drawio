@@ -1,0 +1,125 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T16:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="Halloween Costume Selector Flowchart" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=28;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="200" y="30" width="800" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="I'm a guy" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFACD;strokeColor=#BFBC9A;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="120" y="140" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="I want to hook up" style="fontSize=16;shape=rhombus;fillColor=#ADD8E6;strokeColor=#82A2AC;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="100" y="270" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Go with the clown costume" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#40E0D0;strokeColor=#30A89C;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="400" y="290" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Body-suit, face-paint and mask?" style="fontSize=16;shape=rhombus;fillColor=#ADD8E6;strokeColor=#82A2AC;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="100" y="440" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Enjoy sweating?" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#D2B48C;strokeColor=#9E8769;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="400" y="460" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Happy drinking beer through a straw?" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#D2B48C;strokeColor=#9E8769;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="400" y="630" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Good boy or bad boy?" style="fontSize=16;shape=rhombus;fillColor=#ADD8E6;strokeColor=#82A2AC;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="100" y="610" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Go with rock star, biker, or devil" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#40E0D0;strokeColor=#30A89C;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="400" y="800" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Go with sheriff, pilot, military, or Jesus" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#40E0D0;strokeColor=#30A89C;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="110" y="800" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="I'm a girl" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#FFFACD;strokeColor=#BFBC9A;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="770" y="140" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="I want to hook up" style="fontSize=16;shape=rhombus;fillColor=#ADD8E6;strokeColor=#82A2AC;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="750" y="270" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Go with the &quot;What's your costume?&quot; costume" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#40E0D0;strokeColor=#30A89C;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="1000" y="290" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="Walk home next morning in costume?" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#D2B48C;strokeColor=#9E8769;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="760" y="450" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_14" value="Go with the Catwoman costume" style="rounded=0;fontSize=16;shape=rectangle;fillColor=#40E0D0;strokeColor=#30A89C;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="760" y="620" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_15" value="householdname.com" style="text;html=1;fontSize=12;fillColor=none;strokeColor=none;fontColor=#999999;align=right;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="980" y="950" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;strokeColor=#000000;rounded=0;labelBackgroundColor=none;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="No">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_4" edge="1" parent="1" source="n_2" target="n_4" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="Yes">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4_5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Yes">
+          <mxGeometry x="-0.8" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="500" />
+              <mxPoint x="350" y="670" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4_6" edge="1" parent="1" source="n_4" target="n_6" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="No">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_3_9" edge="1" parent="1" source="n_3" target="n_9" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_5" edge="1" parent="1" source="n_9" target="n_5" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_3" edge="1" parent="1" source="n_5" target="n_3" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="670" />
+              <mxPoint x="630" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_7" edge="1" parent="1" source="n_6" target="n_7" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="Bad">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_8" edge="1" parent="1" source="n_6" target="n_8" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="Good">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_10_11" edge="1" parent="1" source="n_10" target="n_11" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_11_12" edge="1" parent="1" source="n_11" target="n_12" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="No">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_11_13" edge="1" parent="1" source="n_11" target="n_13" style="endArrow=classic;strokeColor=#000000;rounded=0;fontSize=14;fontColor=#000000;strokeWidth=1.5" value="Yes">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_13_14" edge="1" parent="1" source="n_13" target="n_14" style="endArrow=classic;strokeColor=#000000;rounded=0;strokeWidth=1.5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net" modified="2026-03-15T15:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n_1" value="" style="ellipse;fontSize=12;fillColor=#FFD1DC;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="285.0" y="40.0" width="30.0" height="30.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Customer Place Order" style="rounded=1;fontSize=14;fillColor=#FFFACD;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="180.0" y="110.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Order Request System Confirms the Receipt of Order" style="rounded=1;fontSize=14;fillColor=#FFFACD;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="180.0" y="210.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Is the order a normal order?" style="rhombus;fontSize=14;fillColor=#FFE4B5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="170.0" y="310.0" width="260.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Confirm the Order" style="rounded=1;fontSize=14;fillColor=#FFFACD;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="180.0" y="470.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Is the order a special order?" style="rhombus;fontSize=14;fillColor=#FFE4B5;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="500.0" y="310.0" width="260.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="End" style="rounded=1;arcSize=50;fontSize=14;fillColor=#FFD1DC;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="830.0" y="335.0" width="100.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Dispatch the Order" style="rounded=1;fontSize=14;fillColor=#FFFACD;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="180.0" y="570.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="End" style="rounded=1;arcSize=50;fontSize=14;fillColor=#FFD1DC;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="230.0" y="670.0" width="140.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_2" target="n_3" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_3" target="n_4" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_4" target="n_5" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;fontSize=12;fontColor=#666666" value="Yes">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <mxPoint x="-20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_4" target="n_6" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;fontSize=12;fontColor=#666666" value="No">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_6" target="n_7" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;fontSize=12;fontColor=#666666" value="No">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n_6" target="n_5" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;fontSize=12;fontColor=#666666" value="Yes">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="-10" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_5" target="n_8" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_8" target="n_9" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=classic;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" modified="2026-03-14T13:06:19" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="劳动关系流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#4B0082" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="40.0" width="800.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Labor Relations Process" style="rounded=1;fontSize=32;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;arcSize=50" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="140.0" width="600.0" height="90.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Identify Union Representatives" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="260.0" y="300.0" width="480.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Engage in Collective Bargaining" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="240.0" y="450.0" width="520.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Draft Agreements" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="330.0" y="600.0" width="340.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Review Agreements Internally" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="250.0" y="750.0" width="500.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Negotiate Terms with Union" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="255.0" y="900.0" width="490.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Finalize Agreements" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="335.0" y="1050.0" width="330.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Implement Agreements" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="325.0" y="1200.0" width="350.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Monitor Compliance" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="340.0" y="1350.0" width="320.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Address Grievances" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="340.0" y="1500.0" width="320.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Renegotiate as Necessary" style="rounded=1;fontSize=24;fillColor=#E6E6FA;strokeColor=#4B0082;fontColor=#4B0082;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="285.0" y="1650.0" width="430.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_4_2" edge="1" parent="1" source="n_3" target="n_4" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_5_3" edge="1" parent="1" source="n_4" target="n_5" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_4" edge="1" parent="1" source="n_5" target="n_6" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6_7_5" edge="1" parent="1" source="n_6" target="n_7" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_8_6" edge="1" parent="1" source="n_7" target="n_8" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8_9_7" edge="1" parent="1" source="n_8" target="n_9" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_9_10_8" edge="1" parent="1" source="n_9" target="n_10" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10_11_9" edge="1" parent="1" source="n_10" target="n_11" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

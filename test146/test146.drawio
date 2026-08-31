@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" modified="2026-03-20T16:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1" id="celery-flow-1">
+    <mxGraphModel dx="1040" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="喂给AI的精准提示词（1:1还原Celery任务流架构图+去水印）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="120" y="40" width="760" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="web" style="rounded=0;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="120" y="240" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="mysql" style="rounded=0;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="600" y="240" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="redis" style="rounded=0;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="600" y="560" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="celery worker" style="rounded=0;fontSize=20;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=1;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="120" y="560" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2" edge="1" parent="1" source="n_1" target="n_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.4;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_1_2" value="存储发布记录" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;" vertex="1" connectable="0" parent="e_1_2">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_1_3" edge="1" parent="1" source="n_1" target="n_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="293" />
+              <mxPoint x="480" y="440" />
+              <mxPoint x="710" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_1_3" value="传递发布任务（celery task）" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;" vertex="1" connectable="0" parent="e_1_3">
+          <mxGeometry x="0.1" y="0" relative="1" as="geometry">
+            <mxPoint x="-60" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4_3" edge="1" parent="1" source="n_4" target="n_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_4_3" value="获取发布任务" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontColor=#000000;" vertex="1" connectable="0" parent="e_4_3">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

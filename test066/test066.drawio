@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T11:00:00" agent="diagramai2" version="21.0.0">
+  <diagram name="EmployeeEngagementFlow">
+    <mxGraphModel dx="1422" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="diagram_title" value="员工敬业度倡议流程 (Employee Engagement Initiative Process)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#311B92" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="20.0" width="800.0" height="40.0" as="geometry" />
+        </mxCell>
+
+        <!-- Nodes: Main Vertical Flow -->
+        <mxCell id="n_1" value="Start Employee Engagement Initiative Process" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;arcSize=50" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="80.0" width="400.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_2" value="Assess Current Engagement Levels" style="shape=rhombus;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="180.0" width="400.0" height="120.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_3" value="Analyze Employee Feedback" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="320.0" y="340.0" width="360.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_4" value="Identify Areas of Improvement" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="320.0" y="440.0" width="360.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_5" value="Develop Engagement Strategies" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="320.0" y="540.0" width="360.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_6" value="Implement Strategies" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="320.0" y="640.0" width="360.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_7" value="Measure Effectiveness" style="shape=rhombus;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="300.0" y="740.0" width="400.0" height="120.0" as="geometry" />
+        </mxCell>
+
+        <!-- Branch Nodes -->
+        <mxCell id="n_8" value="Continue with Current Strategies" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="900.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_9" value="Revise and Adapt Strategies" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="600.0" y="900.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_10" value="End Employee Engagement Initiative Process" style="rounded=1;fontSize=16;fillColor=#E8E0F8;strokeColor=#5E35B1;fontColor=#311B92;align=center;verticalAlign=middle;html=1;whiteSpace=wrap;arcSize=50" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="1040.0" width="300.0" height="60.0" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e2" value="Survey Results" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;labelBackgroundColor=#F5F5F5;fontColor=#666666;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_4" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_5" target="n_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_6" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e7" value="Improved Engagement" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;labelBackgroundColor=#F5F5F5;fontColor=#666666;" edge="1" parent="1" source="n_7" target="n_8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e8" value="No Improvement" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;labelBackgroundColor=#F5F5F5;fontColor=#666666;" edge="1" parent="1" source="n_7" target="n_9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;" edge="1" parent="1" source="n_8" target="n_10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e10" value="Loop Back to Start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#666666;fontSize=12;" edge="1" parent="1" source="n_9" target="n_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="930" />
+              <mxPoint x="960" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e11" value="Long Term Cycle" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;endArrow=block;endFill=1;fontColor=#666666;fontSize=12;" edge="1" parent="1" source="n_10" target="n_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="1070" />
+              <mxPoint x="40" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

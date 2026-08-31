@@ -1,0 +1,140 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="Mozilla/5.0" version="21.0.0">
+  <diagram name="Bank_Transaction_Process" id="fixed_01">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Nodes: Row 1 (Top) -->
+        <mxCell id="n_start" value="Start" style="rounded=1;arcSize=50;fillColor=#D9534F;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_arrive" value="Customer arrives" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="35" width="130" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_request" value="Customer makes request" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="35" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_id" value="Teller inquires after ID" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="35" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Nodes: Row 2 -->
+        <mxCell id="n_valid" value="Valid?" style="rhombus;fillColor=#5CB85C;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="150" width="100" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_check_bal" value="Check the balance" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="405" y="165" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_bal_alright" value="Is the balance&#xa;alright?" style="rhombus;fillColor=#5CB85C;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="150" width="130" height="80" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_check_policy" value="Check policy" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="165" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Nodes: Row 3 -->
+        <mxCell id="n_end_fail" value="End" style="rounded=1;arcSize=50;fillColor=#D9534F;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="340" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_reject" value="Reject" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="335" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_policy_purview" value="Within the purview&#xa;of the policy?" style="rhombus;fillColor=#5CB85C;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="315" width="160" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Nodes: Row 4 -->
+        <mxCell id="n_log" value="Log transaction" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="540" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_give_cash" value="Give cash to client" style="rounded=1;arcSize=10;fillColor=#4A90E2;strokeColor=none;fontColor=#FFFFFF;fontSize=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="205" y="540" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_end_success" value="End" style="rounded=1;arcSize=50;fillColor=#D9534F;strokeColor=none;fontColor=#FFFFFF;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="545" width="100" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_start" target="n_arrive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_arrive" target="n_request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_request" target="n_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_id" target="n_valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e5" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;align=center;" edge="1" parent="1" source="n_valid" target="n_check_bal">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e6" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;align=center;" edge="1" parent="1" source="n_valid" target="n_end_fail">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint x="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_check_bal" target="n_bal_alright">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e8" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;" edge="1" parent="1" source="n_bal_alright" target="n_check_policy">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e9" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;" edge="1" parent="1" source="n_bal_alright" target="n_reject">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint x="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_check_policy" target="n_policy_purview">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e11" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;" edge="1" parent="1" source="n_policy_purview" target="n_reject">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e12" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;labelBackgroundColor=none;fontColor=#000000;" edge="1" parent="1" source="n_policy_purview" target="n_log">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint x="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_log" target="n_give_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_give_cash" target="n_end_success">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="5.0" version="20.1.0">
+  <diagram name="Audit Flowchart">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="diagram_title" value="Audit Flowchart" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Helvetica" vertex="1" parent="1">
+          <mxGeometry x="550" y="30" width="300" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Main Flow Row -->
+        <mxCell id="n_1" value="Owner + Quality Manager" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#B9E5FB;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="160" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_2" value="Audit Schedule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="280" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_3" value="Audit Specific Process Call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE5CC;strokeColor=#000000;fontSize=12;fontStyle=0;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="480" y="200" width="180" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Upper Branch -->
+        <mxCell id="n_4" value="Non-conformance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="740" y="110" width="140" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_5" value="Non-Conformance / Corrective Action System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=11;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="960" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_6" value="File" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="1300" y="115" width="80" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Lower Branch -->
+        <mxCell id="n_7" value="Conformance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="740" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_8" value="File Audit Results" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="960" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_9" value="Update Audit Schedule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2F2E1;strokeColor=#000000;fontSize=12;fontFamily=Helvetica;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="1150" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Connections -->
+        <mxCell id="e1" edge="1" parent="1" source="n_1" target="n_2" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e2" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e3" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;html=1;strokeColor=#000000;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e4" edge="1" parent="1" source="n_3" target="n_7" style="endArrow=classic;html=1;strokeColor=#000000;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e5" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e7" edge="1" parent="1" source="n_7" target="n_8" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_8" target="n_9" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Corrected Loopbacks -->
+        <mxCell id="e9" edge="1" parent="1" source="n_6" target="n_2" style="endArrow=classic;html=1;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;curved=0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1340" y="420" />
+              <mxPoint x="240" y="420" />
+              <mxPoint x="240" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e10" edge="1" parent="1" source="n_9" target="n_2" style="endArrow=classic;html=1;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;curved=0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="420" />
+              <mxPoint x="240" y="420" />
+              <mxPoint x="240" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T16:00:00" agent="Mozilla/5.0" version="21.0.0">
+  <diagram name="Page-1" id="business-process-01">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Start: 浅灰色胶囊形 -->
+        <mxCell id="node_start" value="Start" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D3D3D3;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Process 1: 亮绿色直角矩形 -->
+        <mxCell id="node_p1" value="Process" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#98FF98;strokeColor=#000000;fontColor=#000000;fontSize=14;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="120" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Decide: 亮黄色菱形 -->
+        <mxCell id="node_decide" value="Decide" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;fontSize=14;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="80" width="100" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Process 2: 亮绿色直角矩形 (Decide右侧) -->
+        <mxCell id="node_p2" value="Process" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#98FF98;strokeColor=#000000;fontColor=#000000;fontSize=14;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="100" width="120" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Process 3: 亮绿色直角矩形 (Process 2下方) -->
+        <mxCell id="node_p3" value="Process" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#98FF98;strokeColor=#000000;fontColor=#000000;fontSize=14;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="220" width="120" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- End: 浅灰色胶囊形 (右下角, 已修正x坐标以实现中心对齐) -->
+        <mxCell id="node_end" value="End" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#D3D3D3;strokeColor=#000000;fontColor=#000000;fontSize=14;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="340" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Start -> P1 -->
+        <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_start" target="node_p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- P1 -> Decide -->
+        <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_p1" target="node_decide">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Decide -> P2 (分支1: 水平向右) -->
+        <mxCell id="edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_decide" target="node_p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- P2 -> P3 (垂直向下) -->
+        <mxCell id="edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_p2" target="node_p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- P3 -> End (垂直向下) -->
+        <mxCell id="edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_p3" target="node_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Decide -> P3 (分支2: 垂直向下 -> 水平向右汇入 P3 左侧) -->
+        <mxCell id="edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="node_decide" target="node_p3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

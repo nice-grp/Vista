@@ -1,0 +1,44 @@
+<mxfile host="app.diagrams.net" modified="2026-03-11T13:46:02" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="代码映射重构示意图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A;fontFamily=Georgia;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="32.0" width="800.0" height="50.0" as="geometry" />
+        </mxCell>
+        <!-- Old Container -->
+        <mxCell id="c_old" value="Old" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;dashPattern=8 8;strokeWidth=2;verticalAlign=top;fontSize=24;fontFamily=Georgia;fontColor=#000000;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="80.0" y="150.0" width="300.0" height="420.0" as="geometry" />
+        </mxCell>
+        <!-- New Container -->
+        <mxCell id="c_new" value="New" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;dashPattern=8 8;strokeWidth=2;verticalAlign=top;fontSize=24;fontFamily=Georgia;fontColor=#000000;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="480.0" y="150.0" width="440.0" height="420.0" as="geometry" />
+        </mxCell>
+        <!-- Nodes -->
+        <mxCell id="n_1" value="dirname" style="rounded=0;fontSize=28;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap;fontFamily=Georgia;" vertex="1" parent="1">
+          <mxGeometry x="105.0" y="250.0" width="250.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="StringLiteral" style="ellipse;fontSize=28;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap;fontFamily=Georgia;" vertex="1" parent="1">
+          <mxGeometry x="520.0" y="210.0" width="280.0" height="80.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="join" style="rounded=0;fontSize=28;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap;fontFamily=Georgia;" vertex="1" parent="1">
+          <mxGeometry x="660.0" y="420.0" width="220.0" height="80.0" as="geometry" />
+        </mxCell>
+        <!-- Edges -->
+        <mxCell id="e_1_3_0" edge="1" parent="1" source="n_1" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeWidth=2.0;strokeColor=#000000;fontSize=18;fontColor=#000000;fontFamily=Georgia;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" value="_map_">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355.0" y="290.0" as="sourcePoint" />
+            <mxPoint x="660.0" y="440.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;rounded=0;startArrow=none;endArrow=classic;endFill=1;strokeWidth=2.0;strokeColor=#000000;fontSize=18;fontColor=#000000;fontFamily=Georgia;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="_para_">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660.0" y="290.0" as="sourcePoint" />
+            <mxPoint x="770.0" y="420.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net" modified="2026-03-09T15:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="Data Model Relationship Diagram" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="400.0" y="40.0" width="800.0" height="60.0" as="geometry" />
+        </mxCell>
+        <!-- Nodes -->
+        <mxCell id="n_1" value="Trigger&#10;_id: [id]&#10;worker: konnector&#10;type: @cron&#10;arguments: 0 31 0 * * 1&#10;message&#10;  ├─ folder_to_save: [id]&#10;  ├─ account: [id]&#10;  └─ konnector: [slug]" style="rounded=0;fontSize=13;fillColor=#F0F4F8;strokeColor=#333333;fontColor=#000000;align=left;verticalAlign=top;fontStyle=0;html=1;whiteSpace=wrap;spacingLeft=15;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="160.0" width="280.0" height="240.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1_title" value="Trigger" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="n_1">
+          <mxGeometry x="0" y="0" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Account&#10;_id: [id]&#10;auth&#10;  ├─ login: [string]&#10;  └─ password: [string]&#10;defaultFolderPath: [string]&#10;account_type: [slug]" style="rounded=0;fontSize=13;fillColor=#F0F4F8;strokeColor=#333333;fontColor=#000000;align=left;verticalAlign=top;fontStyle=0;html=1;whiteSpace=wrap;spacingLeft=15;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="420.0" y="160.0" width="280.0" height="180.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2_title" value="Account" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="n_2">
+          <mxGeometry x="0" y="0" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Konnector&#10;_id: io.cozy.konnectors/[slug]&#10;slug: [slug]&#10;..." style="rounded=0;fontSize=13;fillColor=#F0F4F8;strokeColor=#333333;fontColor=#000000;align=left;verticalAlign=top;fontStyle=0;html=1;whiteSpace=wrap;spacingLeft=15;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="420.0" y="420.0" width="280.0" height="110.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3_title" value="Konnector" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="n_3">
+          <mxGeometry x="0" y="0" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Permission&#10;id: [id]&#10;source_id: [id]&#10;permissions&#10;  └─ saveFolder: [id]&#10;  ..." style="rounded=0;fontSize=13;fillColor=#F0F4F8;strokeColor=#333333;fontColor=#000000;align=left;verticalAlign=top;fontStyle=0;html=1;whiteSpace=wrap;spacingLeft=15;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="780.0" y="160.0" width="280.0" height="160.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4_title" value="Permission" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="n_4">
+          <mxGeometry x="0" y="0" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Folder&#10;_id: [id]&#10;type: directory&#10;path: [string]&#10;referenced_by: [type] [id]" style="rounded=0;fontSize=13;fillColor=#F0F4F8;strokeColor=#333333;fontColor=#000000;align=left;verticalAlign=top;fontStyle=0;html=1;whiteSpace=wrap;spacingLeft=15;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="1140.0" y="160.0" width="280.0" height="140.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5_title" value="Folder" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=14;" vertex="1" parent="n_5">
+          <mxGeometry x="0" y="0" width="280" height="30" as="geometry" />
+        </mxCell>
+        <!-- Edges -->
+        <mxCell id="e_1" value="" style="curved=1;endArrow=block;html=1;exitX=1;exitY=0.7;entryX=0;entryY=0.1;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_1" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="320" as="sourcePoint" />
+            <mxPoint x="1130" y="170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="500" y="120" />
+              <mxPoint x="1000" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2" value="" style="endArrow=block;html=1;exitX=1;exitY=0.75;entryX=0;entryY=0.2;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3" value="" style="curved=1;endArrow=block;html=1;exitX=1;exitY=0.85;entryX=0;entryY=0.5;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_1" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4" value="" style="endArrow=block;html=1;exitX=1;exitY=0.6;entryX=0;entryY=0.5;strokeColor=#000000;endFill=1;dashed=1;" edge="1" parent="1" source="n_2" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5" value="" style="curved=1;endArrow=block;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6" value="" style="curved=1;endArrow=block;html=1;exitX=0.2;exitY=1;entryX=1;entryY=0.2;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_4" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_7" value="" style="curved=1;endArrow=block;html=1;exitX=1;exitY=0.7;entryX=0.2;entryY=0;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_4" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_8" value="" style="curved=1;endArrow=block;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.8;strokeColor=#000000;endFill=1;" edge="1" parent="1" source="n_5" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="600" />
+              <mxPoint x="800" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

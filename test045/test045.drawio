@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net" modified="2026-03-13T13:40:57" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="清关流程" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="0.0" y="20.0" width="1000.0" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1" value="Start Customs Clearance" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="100.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Is Documentation Complete?" style="rounded=0;fontSize=18;shape=rhombus;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="220.0" width="280.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Provide Necessary Documents" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="560.0" y="240.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Pay Duties &amp; Taxes" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="380.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Goods Inspection" style="rounded=0;fontSize=18;shape=rhombus;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="500.0" width="280.0" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Additional Inspection/Provide More Info" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="560.0" y="520.0" width="240.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Release Goods" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="660.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="End Customs Clearance" style="rounded=1;fontSize=18;shape=rectangle;fillColor=#E8D0FF;strokeColor=#4A148C;fontColor=#4A148C;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="200.0" y="780.0" width="280.0" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1_2_0" edge="1" parent="1" source="n_1" target="n_2" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_2_3_1" edge="1" parent="1" source="n_2" target="n_3" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#F5F5F5;fontSize=14;" value="Yes">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2_4_2" edge="1" parent="1" source="n_2" target="n_4" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#F5F5F5;fontSize=14;" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4_2_3" edge="1" parent="1" source="n_4" target="n_2" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680.0" y="190.0" />
+              <mxPoint x="340.0" y="190.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_3_5_4" edge="1" parent="1" source="n_3" target="n_5" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_5_6_5" edge="1" parent="1" source="n_5" target="n_6" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#F5F5F5;fontSize=14;" value="Passed">
+          <mxGeometry x="-0.1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_5_7_6" edge="1" parent="1" source="n_5" target="n_7" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#F5F5F5;fontSize=14;" value="Failed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_7_5_7" edge="1" parent="1" source="n_7" target="n_5" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680.0" y="470.0" />
+              <mxPoint x="340.0" y="470.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6_8_8" edge="1" parent="1" source="n_6" target="n_8" style="html=1;startArrow=none;endArrow=classic;strokeColor=#000000;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

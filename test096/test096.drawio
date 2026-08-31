@@ -1,0 +1,132 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="QualityCheckAssistant" version="21.0.0">
+  <diagram name="Page-1" id="house-painting-flow">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Background Grid/Border Simulation -->
+        <mxCell id="bg_container" value="" style="whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="760" height="1100" as="geometry" />
+        </mxCell>
+        <!-- Title -->
+        <mxCell id="diagram_title" value="Basic Flowcharting&#10;- House Painting" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontStyle=1;fontColor=#003399;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="20" y="40" width="760" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Main Flow Nodes -->
+        <mxCell id="n_1" value="Start" style="rounded=1;arcSize=50;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="140" width="180" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_2" value="Clean all painted surfaces" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="240" width="180" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_3" value="Flaking paint?" style="rhombus;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="350" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_5" value="Do areas need caulking?" style="rhombus;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="500" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_8" value="Exposed wood?" style="rhombus;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="750" width="200" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_10" value="Paint house" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="900" width="180" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_11" value="End" style="rounded=1;arcSize=50;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1000" width="180" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Side Flow Nodes -->
+        <mxCell id="n_4" value="Scrape off flaking paint" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="370" width="200" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_6" value="Remove old caulk as needed" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="520" width="200" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_7" value="Apply new caulk" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="620" width="200" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_9" value="Put primer on exposed wood" style="rounded=1;arcSize=10;fontSize=14;fillColor=#FFFF00;strokeColor=#000000;fontColor=#000000;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="770" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Edges and Labels -->
+        <mxCell id="e1" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;labelBackgroundColor=none;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="e2" value="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e3" value="3 Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry x="-0.1" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="e4" value="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=0;entryX=1;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="n_4" target="e2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e5" value="5 No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e6" value="6 Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_5" target="n_6">
+          <mxGeometry x="-0.1" y="10" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e7" value="7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;" edge="1" parent="1" source="n_6" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e9" value="9 No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_5" target="n_8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e8" value="8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="n_7" target="e9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="650" />
+              <mxPoint x="500" y="665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e10" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_8" target="n_9">
+          <mxGeometry x="-0.1" y="10" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e11" value="10 No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;fontColor=#0000FF;" edge="1" parent="1" source="n_8" target="n_10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_loop3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=1;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="n_9" target="e11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="865" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e12" value="11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;" edge="1" parent="1" source="n_10" target="n_11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

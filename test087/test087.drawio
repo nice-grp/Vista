@@ -1,0 +1,112 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 左侧流程图 1: 利息计算 -->
+        <mxCell id="n_1" value="1" style="ellipse;fontSize=24;fillColor=#007AFF;strokeColor=#007AFF;fontColor=#FFFFFF;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="60" y="40" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Start" style="rounded=1;arcSize=50;fontSize=14;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Input Amount" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="180" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Input Years" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="280" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Input Rate" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="380" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="Compute Interest = Amount*Years*Rate/100" style="rounded=0;fontSize=14;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Output Interest" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="580" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="End" style="rounded=1;arcSize=50;fontSize=14;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="150" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- 右侧流程图 2: 温度判断 -->
+        <mxCell id="n_9" value="2" style="ellipse;fontSize=24;fillColor=#007AFF;strokeColor=#007AFF;fontColor=#FFFFFF;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="1100" y="40" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="Start" style="rounded=1;arcSize=50;fontSize=14;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="820" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="Read Temperature" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="810" y="190" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_12" value="Temperature &lt;32 ?" style="rhombus;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="800" y="300" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n_13" value="Print &quot;Below Freezing&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="650" y="500" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_14" value="Print &quot;Above Freezing&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="950" y="500" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_15" value="End" style="rounded=1;arcSize=50;fontSize=14;shape=rectangle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="820" y="680" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 连线: 左侧 -->
+        <mxCell id="e1" edge="1" parent="1" source="n_2" target="n_3" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_3" target="n_4" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_4" target="n_5" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_5" target="n_6" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_6" target="n_7" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_7" target="n_8" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 连线: 右侧 -->
+        <mxCell id="e7" edge="1" parent="1" source="n_10" target="n_11" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_11" target="n_12" style="endArrow=classic;html=1;strokeColor=#000000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_12" target="n_13" style="endArrow=classic;html=1;strokeColor=#000000;entryX=0.5;entryY=0;exitX=0;exitY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="750" y="350" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9_label" value="YES" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="e9">
+          <mxGeometry x="-0.75" relative="1" as="geometry"><mxPoint x="0" y="-15" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n_12" target="n_14" style="endArrow=classic;html=1;strokeColor=#000000;entryX=0.5;entryY=0;exitX=1;exitY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1050" y="350" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10_label" value="NO" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="-0.75" relative="1" as="geometry"><mxPoint x="0" y="-15" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_13" target="n_15" style="endArrow=classic;html=1;strokeColor=#000000;entryX=0;entryY=0.5;exitX=0.5;exitY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="750" y="710" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n_14" target="n_15" style="endArrow=classic;html=1;strokeColor=#000000;entryX=1;entryY=0.5;exitX=0.5;exitY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1050" y="710" /></Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

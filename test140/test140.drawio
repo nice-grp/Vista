@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T15:30:00" agent="diagramai_fixed" version="20.1.0">
+  <diagram name="Page-1" id="fixed_diagram">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- 1. 接收器外大框 (浅灰色填充) -->
+        <mxCell id="n_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="210" width="460" height="740" as="geometry" />
+        </mxCell>
+        
+        <!-- 2. 接收器标注 (右上角外部) -->
+        <mxCell id="n_label" value="接收器" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#000000;fontFamily=Helvetica;fontStyle=0" vertex="1" parent="1">
+          <mxGeometry x="460" y="150" width="80" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 3. 无线环境 (最顶部云朵) -->
+        <mxCell id="n_1" value="无线环境" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=22;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="180" y="30" width="300" height="130" as="geometry" />
+        </mxCell>
+        
+        <!-- 4. 观察状态 -->
+        <mxCell id="n_2" value="观察状态" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=22;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="190" y="260" width="280" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- 5. 优化参数 -->
+        <mxCell id="n_3" value="优化参数" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=22;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="190" y="420" width="280" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- 6. 估算最佳隐马尔科夫序列 (宽矩形) -->
+        <mxCell id="n_4" value="估算最佳隐马尔科夫&lt;br&gt;稳定状态序列" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=22;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="140" y="580" width="380" height="110" as="geometry" />
+        </mxCell>
+        
+        <!-- 7. 预测状态 -->
+        <mxCell id="n_5" value="预测状态" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=22;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="190" y="770" width="280" height="90" as="geometry" />
+        </mxCell>
+        
+        <!-- 连接线：无线环境 -> 观察状态 -->
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 连接线：观察状态 -> 优化参数 -->
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;sourcePoint=[];targetPoint=[];" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 连接线：优化参数 -> 估算序列 -->
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 连接线：估算序列 -> 预测状态 -->
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;" edge="1" parent="1" source="n_4" target="n_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- 反馈回路：预测状态 (右侧) -> 观察状态 (右侧) -->
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;endFill=1;strokeWidth=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n_5" target="n_2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="815" />
+              <mxPoint x="530" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

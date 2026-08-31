@@ -1,0 +1,130 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="状态转移与编码器流程图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="100" y="50" width="1000" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- 节点定义 (Y=250, X已平移以居中) -->
+        <mxCell id="n_1" value="Start" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="40" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="Skip 1" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="170" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_3" value="Enc 1" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="300" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="Skip 2" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="430" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="Enc 2" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="..." style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=18;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="690" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_7" value="Skip k'" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="820" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_8" value="Enc k'" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="950" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="Final" style="shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#000000;fillColor=#FFFFFF;fontSize=14;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="250" width="80" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- 主路径（短弧线, Peak Y=230） -->
+        <mxCell id="e_1" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_2" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_2" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="275" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_3" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_3" target="n_4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_4" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_4" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_5" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;dashed=1;" edge="1" parent="1" source="n_5" target="n_6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_6" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;dashed=1;" edge="1" parent="1" source="n_6" target="n_7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_7" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_7" target="n_8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_8" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endFill=0;" edge="1" parent="1" source="n_8" target="n_9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1055" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 跳跃路径（长弧线, Peak Y=180） -->
+        <mxCell id="j_1" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=0.5;exitY=0;entryX=0.5;entryY=0;endFill=0;" edge="1" parent="1" source="n_1" target="n_3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_2" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=0.5;exitY=0;entryX=0.5;entryY=0;endFill=0;" edge="1" parent="1" source="n_3" target="n_5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_3" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=0.5;exitY=0;entryX=0.5;entryY=0;endFill=0;dashed=1;" edge="1" parent="1" source="n_5" target="n_7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_4" value="" style="curved=1;endArrow=open;html=1;strokeColor=#000000;exitX=0.5;exitY=0;entryX=0.5;entryY=0;endFill=0;" edge="1" parent="1" source="n_7" target="n_9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

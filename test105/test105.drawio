@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net" modified="2024-03-20T10:00:00" agent="layout-fixer" version="20.1.0">
+  <diagram name="Page-1" id="burger-flow-02">
+    <mxGraphModel dx="1000" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- START 节点 -->
+        <mxCell id="n_1" value="START" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontStyle=1;fontFamily=Helvetica;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="120" y="20" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- Order Burger 节点 -->
+        <mxCell id="n_2" value="Order Burger" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontFamily=Helvetica;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="120" y="110" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- Want Fries? 决策节点 -->
+        <mxCell id="n_3" value="Want Fries?" style="shape=rhombus;whiteSpace=wrap;html=1;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="120" y="200" width="200" height="100" as="geometry" />
+        </mxCell>
+        <!-- Order Fries 节点 -->
+        <mxCell id="n_4" value="Order Fries" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontFamily=Helvetica;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="440" y="220" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- Pay cashier 节点 -->
+        <mxCell id="n_5" value="Pay cashier" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontFamily=Helvetica;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="120" y="380" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- END 节点 -->
+        <mxCell id="n_6" value="END" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fontSize=18;fillColor=#E6EE9C;strokeColor=#2C3E50;fontColor=#000000;align=center;verticalAlign=middle;strokeWidth=2;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="120" y="480" width="200" height="60" as="geometry" />
+        </mxCell>
+        <!-- 版权文字 -->
+        <mxCell id="n_7" value="© teach-ict.com" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontColor=#000000;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="440" y="520" width="200" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- 连线 START -> Order Burger -->
+        <mxCell id="e_1" edge="1" parent="1" source="n_1" target="n_2" style="rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线 Order Burger -> Want Fries? -->
+        <mxCell id="e_2" edge="1" parent="1" source="n_2" target="n_3" style="rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- 连线 Want Fries? -> Order Fries (Yes) -->
+        <mxCell id="e_3_yes" edge="1" parent="1" source="n_3" target="n_4" style="rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;jettySize=auto;orthogonalLoop=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_yes_label" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=16;fontColor=#000000;fontFamily=Helvetica;" vertex="1" connectable="0" parent="e_3_yes">
+          <mxGeometry x="-0.15" relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 连线 Want Fries? -> Pay cashier (No) -->
+        <mxCell id="e_3_no" edge="1" parent="1" source="n_3" target="n_5" style="rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3_no_label" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=16;fontColor=#000000;fontFamily=Helvetica;" vertex="1" connectable="0" parent="e_3_no">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- 回环连线 Order Fries -> Pay cashier -->
+        <mxCell id="e_4" edge="1" parent="1" source="n_4" target="n_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <!-- 连线 Pay cashier -> END -->
+        <mxCell id="e_5" edge="1" parent="1" source="n_5" target="n_6" style="rounded=0;strokeColor=#2C3E50;strokeWidth=2;endArrow=block;endFill=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

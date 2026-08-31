@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" modified="2026-04-05T22:51:14" agent="diagramai2" version="20.1.0">
+  <diagram name="Page-1">
+    <mxGraphModel dx="960" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" value="数据库表关系图" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=26;fontStyle=1;fillColor=none;strokeColor=none;fontColor=#0F172A" vertex="1" parent="1">
+          <mxGeometry x="60.0" y="24.0" width="800.0" height="39.0" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1" value="Schema Layout" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="84.0" y="177.0" width="1051.3988" height="911.6108" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1-1" value="Left Tables" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="c_1">
+          <mxGeometry x="24.0" y="73.0" width="460.99999999999994" height="818.6108" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1-2" value="Right Tables" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="c_1">
+          <mxGeometry x="602.5999999999999" y="73.0" width="424.79879999999997" height="464.3892" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1-1-1" value="dataset" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1">
+          <mxGeometry x="39.00000000000003" y="73.0" width="382.99999999999994" height="264.4096" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1-1-2" value="experiment_type" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1">
+          <mxGeometry x="24.00000000000003" y="414.24160000000006" width="412.99999999999994" height="384.3692" as="geometry" />
+        </mxCell>
+        <mxCell id="c_1-2-1" value="dataset_experiment_type" style="rounded=0;fontSize=22;align=center;verticalAlign=top;strokeColor=none;fillColor=none;spacingTop=10;html=1;whiteSpace=wrap" vertex="1" parent="c_1-2">
+          <mxGeometry x="24.0" y="73.0" width="376.79879999999997" height="371.3892" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-1-1-1" value="..." style="rounded=0;fontSize=28;fillColor=#93C5FD;strokeColor=#6E94BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1-1">
+          <mxGeometry x="24.0" y="73.0" width="334.99999999999994" height="51.45" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-1-1-2" value="&lt; 5 | 689 rows | 37 &gt;" style="rounded=0;fontSize=24;fillColor=#93C5FD;strokeColor=#6E94BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1-1">
+          <mxGeometry x="24.0" y="171.50959999999998" width="334.99999999999994" height="72.9" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-1-2-1" value="term | text[2147483647]" style="rounded=0;fontSize=24;fillColor=#BDD7C4;strokeColor=#8EA193;fontColor=#0F172A;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1-2">
+          <mxGeometry x="24.0" y="73.0" width="364.99999999999994" height="72.9" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-1-2-2" value="iri | text[2147483647]" style="rounded=0;fontSize=24;fillColor=#93C5FD;strokeColor=#6E94BE;fontColor=#0F172A;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1-2">
+          <mxGeometry x="24.0" y="209.89999999999998" width="364.99999999999994" height="72.9" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-1-2-3" value="&lt; 0 | 12 rows | 1 &gt;" style="rounded=0;fontSize=24;fillColor=#93C5FD;strokeColor=#6E94BE;fontColor=#0F172A;align=center;verticalAlign=middle;strokeWidth=2.0;html=1;whiteSpace=wrap" vertex="1" parent="c_1-1-2">
+          <mxGeometry x="24.0" y="312.91919999999993" width="364.99999999999994" height="51.45" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-2-1-1" value="dataset_id" style="rounded=0;fontSize=28;fillColor=#BDD7C4;strokeColor=#8EA193;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="c_1-2-1">
+          <mxGeometry x="24.0" y="102.92000000000002" width="328.79879999999997" height="51.45" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-2-1-2" value="experiment_type" style="rounded=0;fontSize=28;fillColor=#BDD7C4;strokeColor=#8EA193;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="c_1-2-1">
+          <mxGeometry x="24.0" y="218.37" width="328.79879999999997" height="51.45" as="geometry" />
+        </mxCell>
+        <mxCell id="n_1-2-1-3" value="&lt; 2 | 665 rows | &gt;" style="rounded=0;fontSize=24;fillColor=#93C5FD;strokeColor=#6E94BE;fontColor=#0F172A;align=center;verticalAlign=middle;html=1;whiteSpace=wrap" vertex="1" parent="c_1-2-1">
+          <mxGeometry x="24.0" y="299.9392" width="328.79879999999997" height="51.45" as="geometry" />
+        </mxCell>
+        <mxCell id="n_2" value="文本 编辑 1 Generated by SchemaSpy" style="rounded=0;fontSize=24;fillColor=#F0F0F0;strokeColor=#B4B4B4;fontColor=#0F172A;align=center;verticalAlign=middle;strokeWidth=0.0;html=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="84.0" y="1168.6108" width="1051.3988" height="80.19" as="geometry" />
+        </mxCell>
+        <mxCell id="e_1-1-1-2_1-2-1-1_0" edge="1" parent="1" source="n_1-1-1-2" target="n_1-2-1-1" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=oval;startFill=1;endArrow=block;endFill=1;strokeWidth=2.0;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" sourcePoint="338.5,530.9595999999999" targetPoint="898.9993999999999,451.64500000000004" />
+        </mxCell>
+        <mxCell id="e_1-1-2-1_1-2-1-2_1" edge="1" parent="1" source="n_1-1-2-1" target="n_1-2-1-2" style="html=1;edgeStyle=curvedEdgeStyle;rounded=0;curved=1;startArrow=oval;startFill=1;endArrow=block;endFill=1;strokeWidth=2.0;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry" sourcePoint="338.5,773.6916000000001" targetPoint="898.9993999999999,567.095" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

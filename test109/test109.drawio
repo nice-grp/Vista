@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net" modified="2024-03-21T00:00:00" agent="质检助手" version="20.1.0">
+  <diagram name="Page-1" id="collection-system-map">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Root Node: 注册/登录 (Centered at X=500) -->
+        <mxCell id="n_1" value="注册/登录" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#B0B0B0;fontColor=#000000;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="425" y="50" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Left Branch Group (Symmetric to right) -->
+        <mxCell id="n_2" value="委案方" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4285f4;strokeColor=#B0B0B0;fontColor=#000000;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="100" y="150" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="n_3" value="消息" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a4c2f4;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="150" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_4" value="发布委案" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a4c2f4;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="230" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_5" value="催收中委案" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a4c2f4;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="310" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_6" value="已确认还款" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a4c2f4;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="390" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Right Branch Group (Symmetric to left) -->
+        <mxCell id="n_7" value="催收方" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#34c759;strokeColor=#B0B0B0;fontColor=#000000;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="550" y="150" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_8" value="消息" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a5e9cb;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="750" y="150" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_9" value="抢标" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a5e9cb;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="750" y="230" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_10" value="催收中" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a5e9cb;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="750" y="310" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n_11" value="待收金额" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a5e9cb;strokeColor=#B0B0B0;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="750" y="390" width="150" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: Root to Branches -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_1" target="n_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_1" target="n_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Edges: Left Branch to Sub-functions -->
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_2" target="n_3" />
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_2" target="n_4" />
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_2" target="n_5" />
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_2" target="n_6" />
+
+        <!-- Edges: Right Branch to Sub-functions -->
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_7" target="n_8" />
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_7" target="n_9" />
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_7" target="n_10" />
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;strokeColor=#B0B0B0;" edge="1" parent="1" source="n_7" target="n_11" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
